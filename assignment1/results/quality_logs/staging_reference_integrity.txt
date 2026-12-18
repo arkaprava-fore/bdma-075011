@@ -1,0 +1,9 @@
+﻿Reference integrity audit for dark_batch_staging
+orders.customer_id -> customers: checked=1052, invalid=0
+inventory_movements.batch_id -> inventory_batches: checked=6174, invalid=0
+payments.order_id -> orders: checked=903, invalid=0
+deliveries.order_id -> orders: checked=885, invalid=0
+returns_refunds.order_id -> orders: checked=61, invalid=0
+returns_refunds.payment_id -> payments: checked=61, invalid=0
+returns_refunds.restock_batch_id -> inventory_batches: checked=18, invalid=0
+PASS: all audited references resolve.

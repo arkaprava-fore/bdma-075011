@@ -22,3 +22,15 @@ against a captured payment of 5,600 paise. The treatment preserves the earlier
 4,000-paise refund and adjusts the later refund to 1,600 paise, retaining its
 original amount and recording a review flag. This demonstrates a correction to
 synthetic records. Actual financial reconciliation would require source evidence.
+
+
+## Cross-collection reference audit
+
+The read-only `scripts/07_reference_integrity.js` records the number checked and
+the number invalid for each relationship. A payment must belong to the same
+order as the refund and have a BSON capture date. Historical captured payments
+can have a refunded status. Refunded amounts are checked separately by the
+quality script.
+
+- [Staging reference audit](staging_reference_integrity.txt)
+- [Clean reference audit](clean_reference_integrity.txt)
