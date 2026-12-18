@@ -8,6 +8,40 @@ expiry (FEFO), order fulfilment and dispatch. All data is synthetic.
 
 **AI assistance.** I used Claude to develop and test the initial Python and MongoDB implementation. I used ChatGPT Codex to review and improve the validation checks and verify the workflow end to end.
 
+## Results at a glance
+
+- **1,052 synthetic orders** across six dark stores, generated with seed 42.
+- **2,341 batches reconciled** against the inventory movement ledger. The [worked trace](results/query_outputs/06_batch_trace_output.txt) shows batch B001 receiving 20 units and dispatching two to order O0001, leaving 18.
+- **Zero findings across 11 quality checks** in [staging](results/quality_logs/staging_data_quality_log.txt) and [clean data](results/quality_logs/clean_data_quality_log.txt). The [fixture run](results/quality_logs/test_fixture_data_quality_log_after_treatment.txt) records two allocation cases still flagged for manual review.
+- The [reference audit](results/quality_logs/clean_reference_integrity.txt) checks links across inventory movements, orders, deliveries, payments and refunds. See the [query outputs](results/query_outputs/05_queries_output.txt) for the assignment demonstrations.
+
+## Core relationships
+
+Order items and their batch allocations are embedded inside an order. The diagram shows collection references, including the link from each embedded allocation to its inventory batch.
+
+```mermaid
+erDiagram
+    direction TB
+    SUPPLIER ||--o{ PURCHASE_ORDER : receives
+    PURCHASE_ORDER ||--o{ INVENTORY_BATCH : supplies
+    INVENTORY_BATCH ||--o{ STOCK_MOVEMENT : records
+    CUSTOMER ||--o{ CUSTOMER_ORDER : places
+    INVENTORY_BATCH }o--o{ CUSTOMER_ORDER : "linked via allocations"
+```
+
+The [full schema](docs/schema_design.md) covers all 12 collections. See the [data dictionary](docs/data_dictionary.md) and [sample documents](docs/sample_documents.md) for field details.
+
+## Reproduce on Windows
+
+With Python, MongoDB Community Server and `mongosh` on PATH, run these commands from the repository root.
+
+```powershell
+python -m pip install -r assignment1/requirements.txt
+powershell -NoProfile -ExecutionPolicy Bypass -File assignment1/run_all.ps1
+```
+
+The runner starts a dedicated local MongoDB instance on an available port, regenerates the seed-42 data and refreshes the saved logs. Loaders reset the project databases inside that disposable instance. The script stops its MongoDB process and prints the temporary data directory at the end. For individual Linux or Windows commands, see [Run order](#run-order-clean-checkout--queries).
+
 ## Tested environment versions
 
 | Tool | Version |
@@ -32,6 +66,8 @@ MongoDB 9.0.8, and mongosh 2.14.2. See the saved staging, clean, and fixture log
 ```
 assignment1/
 ├── README.md                      (this file)
+├── requirements.txt               pinned Python dependency
+├── run_all.ps1                     Windows reproduction entry point
 ├── data/
 │   ├── raw/                       generator output: Extended JSON per collection + generation_settings.json
 │   └── test_fixture/              SEPARATELY LABELLED deliberately-malformed records (see docs below)
@@ -44,7 +80,8 @@ assignment1/
 │   ├── 03_clean_and_build.js      staging -> dark_batch (clean), validators + indexes
 │   ├── 04_data_quality_checks.js  the 11 data-quality rules, runs against any target DB
 │   ├── 05_queries.js              the required query set
-│   └── 06_batch_trace.js          the advanced demo: batch B001 / order O0001 trace
+│   ├── 06_batch_trace.js          the batch B001 / order O0001 trace
+│   └── 07_reference_integrity.js  read-only cross-collection reference audit
 ├── docs/
 │   ├── schema_design.md           12 collections, embedding/referencing rationale
 │   ├── data_dictionary.md         field-by-field dictionary (type, nullability, etc.)
@@ -115,12 +152,14 @@ mongosh scripts/01_load_staging.js
 # 3. Profile the raw staging data (read-only)
 mongosh "mongodb://127.0.0.1:27017/dark_batch_staging" scripts/02_profile_staging.js
 mongosh "mongodb://127.0.0.1:27017/dark_batch_staging" scripts/04_data_quality_checks.js
+mongosh "mongodb://127.0.0.1:27017/dark_batch_staging" scripts/07_reference_integrity.js
 
 # 4. Build the clean, analysis-ready database (validators + indexes)
 mongosh scripts/03_clean_and_build.js
 
 # 5. Run data quality checks against the clean database (expect 0 issues on every rule)
 mongosh "mongodb://127.0.0.1:27017/dark_batch" scripts/04_data_quality_checks.js
+mongosh "mongodb://127.0.0.1:27017/dark_batch" scripts/07_reference_integrity.js
 
 # 6. (Evidence that the checks work) build + load + check the deliberately-bad fixture
 python3 scripts/build_test_fixture.py
@@ -148,6 +187,7 @@ mongosh "mongodb://127.0.0.1:27017/dark_batch_staging" scripts\02_profile_stagin
 mongosh "mongodb://127.0.0.1:27017/dark_batch_staging" scripts/04_data_quality_checks.js
 mongosh scripts\03_clean_and_build.js
 mongosh "mongodb://127.0.0.1:27017/dark_batch" scripts\04_data_quality_checks.js
+mongosh "mongodb://127.0.0.1:27017/dark_batch" scripts\07_reference_integrity.js
 
 python scripts\build_test_fixture.py
 mongosh scripts\00_load_test_fixture.js
@@ -176,7 +216,7 @@ row counts and the B001/O0001 trace should come out identical every time (seed-f
   in this assignment uses network credentials — `mongod` runs locally with no auth
   configured, consistent with a local/pilot-scale dev setup.
 
-## Known assumptions / limitations (recorded per the brief's "Instruction to the receiving AI")
+## Known assumptions and limitations
 
 - **Scale:** generated at the suggested pilot scale (~1,000 orders), not the optional
   50,000-order scale-up.
