@@ -1,0 +1,66 @@
+Profiling database: dark_batch_staging
+
+customers: 350 documents, fields=[_id, name, phone, email, registered_at, status, addresses]
+products: 37 documents, fields=[_id, name, category, pack_size, unit_price_paise, shelf_life_days, storage_class, is_active, created_at]
+dark_stores: 6 documents, fields=[_id, name, city, locality, lat, lng, delivery_radius_km, operating_hours, is_active]
+suppliers: 7 documents, fields=[_id, name, category_focus, contact_phone, lead_time_days, is_active]
+riders: 32 documents, fields=[_id, name, phone, assigned_store_id, shift, status, joined_at]
+purchase_orders: 2371 documents, fields=[_id, supplier_id, store_id, status, placed_at, expected_delivery_at, created_from_reorder, lines]
+inventory_batches: 2341 documents, fields=[_id, product_id, store_id, supplier_id, purchase_order_id, po_line_index, received_qty, current_units, reserved_units, unit_cost_paise, received_at, expiry_at, status]
+inventory_movements: 6174 documents, fields=[_id, batch_id, product_id, store_id, movement_type, qty_delta, event_time, source_ref, resulting_balance, reason]
+orders: 1052 documents, fields=[_id, customer_id, store_id, address_id, placed_at, status, status_history, items, order_total_paise, cancellation, rider_id]
+payments: 903 documents, fields=[_id, order_id, amount_paise, method, attempted_at, status, captured_at, failure_reason]
+deliveries: 885 documents, fields=[_id, order_id, rider_id, store_id, attempt_number, dispatched_at, delivered_at, status, failure_reason, sla_minutes_target, delivered_in_minutes]
+returns_refunds: 61 documents, fields=[_id, order_id, payment_id, type, reason, requested_at, items, refund_amount_paise, refund_status, processed_at, restock_batch_id]
+
+=== Summary ===
+[
+  {
+    collection: 'customers',
+    count: 350
+  },
+  {
+    collection: 'products',
+    count: 37
+  },
+  {
+    collection: 'dark_stores',
+    count: 6
+  },
+  {
+    collection: 'suppliers',
+    count: 7
+  },
+  {
+    collection: 'riders',
+    count: 32
+  },
+  {
+    collection: 'purchase_orders',
+    count: 2371
+  },
+  {
+    collection: 'inventory_batches',
+    count: 2341
+  },
+  {
+    collection: 'inventory_movements',
+    count: 6174
+  },
+  {
+    collection: 'orders',
+    count: 1052
+  },
+  {
+    collection: 'payments',
+    count: 903
+  },
+  {
+    collection: 'deliveries',
+    count: 885
+  },
+  {
+    collection: 'returns_refunds',
+    count: 61
+  }
+]

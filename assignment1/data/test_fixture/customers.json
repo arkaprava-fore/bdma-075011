@@ -1,0 +1,48 @@
+[
+  {
+    "_id": "FXCUST01",
+    "name": "Test Customer One",
+    "phone": "+91-9000000001",
+    "email": "fx.customer1@example-mail.com",
+    "registered_at": {
+      "$date": "2026-01-01T00:00:00Z"
+    },
+    "status": "active",
+    "addresses": [
+      {
+        "address_id": "ADDR1",
+        "label": "home",
+        "line1": "Test Lane 1",
+        "locality": "Test Locality",
+        "city": "Delhi",
+        "pincode": "110001",
+        "lat": 28.63,
+        "lng": 77.21,
+        "is_default": true
+      }
+    ]
+  },
+  {
+    "_id": "FXCUST902",
+    "name": null,
+    "phone": "+91-9000000099",
+    "email": "fx.badnull@example-mail.com",
+    "registered_at": {
+      "$date": "2026-01-01T00:00:00Z"
+    },
+    "status": "active",
+    "addresses": [
+      {
+        "address_id": "ADDR1",
+        "label": "home",
+        "line1": "Test Lane 9",
+        "locality": "Test Locality",
+        "city": "Delhi",
+        "pincode": "110001",
+        "lat": 28.63,
+        "lng": 77.21,
+        "is_default": true
+      }
+    ]
+  }
+]

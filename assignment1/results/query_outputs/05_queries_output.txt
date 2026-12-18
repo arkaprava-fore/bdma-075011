@@ -1,0 +1,297 @@
+================ Q1: Creation / insertion ================
+Input: a brand-new customer signing up.
+Logic: plain insertOne into customers.
+Expected output: acknowledged insert with the new _id.
+{
+  acknowledged: true,
+  insertedId: 'CUSTDEMO1'
+}
+Takeaway: creation commands are ordinary insertOne/insertMany calls; no special handling needed.
+
+================ Q2: Filter + projection + sort + count ================
+Input: all active products in the 'Dairy' category.
+Eligible records: products.category == 'Dairy' and is_active == true.
+Logic: find with a filter, project only the fields a shopper needs, sort by price ascending.
+Expected output: 5 dairy products, cheapest first.
+[
+  {
+    _id: 'SKU0001',
+    name: 'Toned Milk 500 ml',
+    pack_size: '500 ml',
+    unit_price_paise: 2800
+  },
+  {
+    _id: 'SKU0002',
+    name: 'Curd Cup 400 g',
+    pack_size: '400 g',
+    unit_price_paise: 4500
+  },
+  {
+    _id: 'SKU0004',
+    name: 'Butter 100 g',
+    pack_size: '100 g',
+    unit_price_paise: 5500
+  },
+  {
+    _id: 'SKU0003',
+    name: 'Paneer 200 g',
+    pack_size: '200 g',
+    unit_price_paise: 8900
+  },
+  {
+    _id: 'SKU0005',
+    name: 'Cheese Slices 200 g',
+    pack_size: '200 g',
+    unit_price_paise: 12000
+  }
+]
+Count check: db.products.countDocuments({category:"Dairy"}) = 5
+Takeaway: category is a flat field on products, so this is a single-collection filter with no joins.
+
+================ Q3: Expiring inventory by store ================
+Input: reference time 2026-06-30T00:00:00.000Z (the dataset's own snapshot date), window = next 10 days.
+Eligible records: inventory_batches with status='active' and expiry_at between now and now+10 days.
+Logic: filter + group by store_id to roll up batch counts and total units per store.
+Expected output: one row per store with at-risk batch/unit counts for the next 10 simulated days.
+[
+  {
+    batches_expiring: 12,
+    units_at_risk: 360,
+    store_id: 'DS003',
+    store_name: 'Sector 62 Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 360,
+    store_id: 'DS005',
+    store_name: 'NIT Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 360,
+    store_id: 'DS006',
+    store_name: 'Dwarka Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 359,
+    store_id: 'DS004',
+    store_name: 'Raj Nagar Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 356,
+    store_id: 'DS002',
+    store_name: 'Cyber City Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 355,
+    store_id: 'DS001',
+    store_name: 'Connaught Place Dark Store'
+  }
+]
+Takeaway: this is the kind of query a store manager would check daily to prioritise FEFO sell-through or write-offs.
+
+================ Q4: Cancelled orders ================
+Input: every order whose lifecycle ended in cancellation.
+Eligible records: orders.status == 'cancelled'.
+Logic: filter + projection of the cancellation reason/time + sort by most recent first.
+Expected output: total cancelled = 85; showing the 10 most recent below.
+[
+  {
+    _id: 'O1042',
+    store_id: 'DS003',
+    order_total_paise: 12700,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-29T04:20:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O1044',
+    store_id: 'DS006',
+    order_total_paise: 24000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-29T03:40:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O1015',
+    store_id: 'DS006',
+    order_total_paise: 10000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-24T07:36:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  },
+  {
+    _id: 'O0997',
+    store_id: 'DS002',
+    order_total_paise: 42800,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-20T16:17:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  },
+  {
+    _id: 'O0995',
+    store_id: 'DS006',
+    order_total_paise: 39600,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-19T08:10:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0994',
+    store_id: 'DS005',
+    order_total_paise: 56000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-19T06:34:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0959',
+    store_id: 'DS002',
+    order_total_paise: 55800,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-14T02:45:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0943',
+    store_id: 'DS006',
+    order_total_paise: 26500,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-11T08:17:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  },
+  {
+    _id: 'O0912',
+    store_id: 'DS001',
+    order_total_paise: 2000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-06T07:37:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0899',
+    store_id: 'DS006',
+    order_total_paise: 39000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-02T06:41:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  }
+]
+Takeaway: cancellation.reason distinguishes 'payment failed' from 'customer cancelled after payment', which matters for refund handling.
+
+================ Q5: Relationship-aware query (embedded items + $lookup) ================
+Input: delivered orders, with each line item enriched with its live product name/category.
+Eligible records: orders.status == 'delivered', embedded items[] unwound one row per item.
+Logic: $unwind the embedded items array, then $lookup into products (a referenced collection) to join category info - demonstrates reading an embedded array alongside a referenced join in one pipeline.
+Expected output: one row per (order, item) pair with the item's product name/category joined in.
+[
+  {
+    order_id: 'O0001',
+    product_name: 'Toned Milk 500 ml',
+    category: 'Dairy',
+    qty: 2,
+    line_total_paise: 5600
+  },
+  {
+    order_id: 'O0003',
+    product_name: 'Instant Noodles 4pk',
+    category: 'Snacks',
+    qty: 3,
+    line_total_paise: 16800
+  },
+  {
+    order_id: 'O0004',
+    product_name: 'Cheese Slices 200 g',
+    category: 'Dairy',
+    qty: 1,
+    line_total_paise: 12000
+  },
+  {
+    order_id: 'O0004',
+    product_name: 'Curd Cup 400 g',
+    category: 'Dairy',
+    qty: 3,
+    line_total_paise: 13500
+  },
+  {
+    order_id: 'O0005',
+    product_name: 'Toned Milk 500 ml',
+    category: 'Dairy',
+    qty: 1,
+    line_total_paise: 2800
+  },
+  {
+    order_id: 'O0006',
+    product_name: 'Cola 750 ml',
+    category: 'Beverages',
+    qty: 2,
+    line_total_paise: 9000
+  },
+  {
+    order_id: 'O0006',
+    product_name: 'Curd Cup 400 g',
+    category: 'Dairy',
+    qty: 1,
+    line_total_paise: 4500
+  }
+]
+Takeaway: items/allocations are embedded because they're always read with their order; product category is referenced and joined only when a report needs it.
+
+================ Q6 (optional): Delivery SLA performance ================
+Input: all completed (status='delivered') delivery attempts.
+Eligible records: deliveries.status == 'delivered'.
+Logic: compute on-time vs late by comparing delivered_in_minutes to sla_minutes_target, group by store.
+Expected output: one row per store with delivered count and on-time %.
+[
+  {
+    delivered: 112,
+    on_time: 93,
+    store_id: 'DS004',
+    on_time_pct: 83
+  },
+  {
+    delivered: 159,
+    on_time: 128,
+    store_id: 'DS002',
+    on_time_pct: 80.5
+  },
+  {
+    delivered: 135,
+    on_time: 108,
+    store_id: 'DS006',
+    on_time_pct: 80
+  },
+  {
+    delivered: 111,
+    on_time: 87,
+    store_id: 'DS003',
+    on_time_pct: 78.4
+  },
+  {
+    delivered: 131,
+    on_time: 100,
+    store_id: 'DS005',
+    on_time_pct: 76.3
+  },
+  {
+    delivered: 151,
+    on_time: 112,
+    store_id: 'DS001',
+    on_time_pct: 74.2
+  }
+]
+Takeaway: optional once the assessed work is complete, included here as it reuses the same deliveries collection with no extra modelling.
+

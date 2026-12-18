@@ -1,0 +1,23 @@
+[
+  {
+    "_id": "FXPO001",
+    "supplier_id": "FXSUP01",
+    "store_id": "FXDS01",
+    "status": "received",
+    "placed_at": {
+      "$date": "2026-01-01T05:00:00Z"
+    },
+    "expected_delivery_at": {
+      "$date": "2026-01-01T06:00:00Z"
+    },
+    "created_from_reorder": false,
+    "lines": [
+      {
+        "product_id": "FXSKU01",
+        "ordered_qty": 20,
+        "received_qty": 20,
+        "unit_cost_paise": 1680
+      }
+    ]
+  }
+]

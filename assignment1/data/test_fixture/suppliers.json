@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "FXSUP01",
+    "name": "Test Dairy Supplier",
+    "category_focus": [
+      "Dairy"
+    ],
+    "contact_phone": "+91-11-40000000",
+    "lead_time_days": 1,
+    "is_active": true
+  }
+]

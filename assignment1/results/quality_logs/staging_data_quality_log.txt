@@ -1,0 +1,97 @@
+Running data quality checks against: dark_batch_staging  (APPLY_TREATMENT=false)
+
+[duplicate_ids] before=0  after=0  — Keep the earliest-received batch for each (purchase_order_id, po_line_index); delete later duplicate receipts.
+[nulls_in_required_fields] before=0  after=0  — Reject/quarantine records with null required fields; do not promote into the clean collection.
+[type_mismatches] before=0  after=0  — Cast numeric-looking strings to int; if not castable, quarantine the record.
+[inconsistent_categories] before=0  after=0  — Quarantine products whose category is outside the allowed catalog enum (needs manual categorisation).
+[invalid_ranges_and_dates] before=0  after=0  — Quarantine batches with expiry_at <= received_at or negative unit counts (corrupt receipt record).
+[broken_references] before=0  after=0  — Quarantine orders whose customer_id does not resolve to an existing customer document.
+[mismatched_store_sku_allocations] before=0  after=0  — Flag affected orders for manual reconciliation; do not trust their allocations for stock reporting.
+[expired_allocations] before=0  after=0  — Flag affected orders: an order should never be allocated from a batch that had already expired at order time.
+[negative_available_stock] before=0  after=0  — Clamp reserved_units to current_units and flag for inventory audit (reservation ledger is inconsistent).
+[unreconciled_stock_totals] before=0  after=0  — Recompute current_units from the movement ledger (ledger is the source of truth) and correct the stored value.
+[unreconciled_payment_totals] before=0  after=0  — Cap cumulative processed refunds at the captured amount, preserving earlier refunds first and flagging adjustments.
+
+=== Data quality check summary ===
+[
+  {
+    rule: 'duplicate_ids',
+    before_count: 0,
+    treatment: 'Keep the earliest-received batch for each (purchase_order_id, po_line_index); delete later duplicate receipts.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'nulls_in_required_fields',
+    before_count: 0,
+    treatment: 'Reject/quarantine records with null required fields; do not promote into the clean collection.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'type_mismatches',
+    before_count: 0,
+    treatment: 'Cast numeric-looking strings to int; if not castable, quarantine the record.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'inconsistent_categories',
+    before_count: 0,
+    treatment: 'Quarantine products whose category is outside the allowed catalog enum (needs manual categorisation).',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'invalid_ranges_and_dates',
+    before_count: 0,
+    treatment: 'Quarantine batches with expiry_at <= received_at or negative unit counts (corrupt receipt record).',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'broken_references',
+    before_count: 0,
+    treatment: 'Quarantine orders whose customer_id does not resolve to an existing customer document.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'mismatched_store_sku_allocations',
+    before_count: 0,
+    treatment: 'Flag affected orders for manual reconciliation; do not trust their allocations for stock reporting.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'expired_allocations',
+    before_count: 0,
+    treatment: 'Flag affected orders: an order should never be allocated from a batch that had already expired at order time.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'negative_available_stock',
+    before_count: 0,
+    treatment: 'Clamp reserved_units to current_units and flag for inventory audit (reservation ledger is inconsistent).',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'unreconciled_stock_totals',
+    before_count: 0,
+    treatment: 'Recompute current_units from the movement ledger (ledger is the source of truth) and correct the stored value.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'unreconciled_payment_totals',
+    before_count: 0,
+    treatment: 'Cap cumulative processed refunds at the captured amount, preserving earlier refunds first and flagging adjustments.',
+    after_count: 0,
+    examples: []
+  }
+]
+
+Total issues found: 0  |  Unhandled findings: 0
+Orders still requiring manual review: 0

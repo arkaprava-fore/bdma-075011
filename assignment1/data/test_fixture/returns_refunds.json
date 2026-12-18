@@ -1,0 +1,36 @@
+[
+  {
+    "_id": "FXRET901",
+    "order_id": "FXO001",
+    "payment_id": "FXPAY001",
+    "type": "refund",
+    "reason": "fixture: over-refund test",
+    "requested_at": {
+      "$date": "2026-01-02T09:00:00Z"
+    },
+    "items": null,
+    "refund_amount_paise": 4000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-02T10:00:00Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "FXRET902",
+    "order_id": "FXO001",
+    "payment_id": "FXPAY001",
+    "type": "refund",
+    "reason": "fixture: cumulative over-refund test",
+    "requested_at": {
+      "$date": "2026-01-02T10:00:00Z"
+    },
+    "items": null,
+    "refund_amount_paise": 4000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-02T11:00:00Z"
+    },
+    "restock_batch_id": null
+  }
+]

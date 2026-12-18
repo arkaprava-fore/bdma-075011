@@ -1,0 +1,174 @@
+[
+  {
+    "_id": "FXO001",
+    "customer_id": "FXCUST01",
+    "store_id": "FXDS01",
+    "address_id": "ADDR1",
+    "placed_at": {
+      "$date": "2026-01-01T09:00:00Z"
+    },
+    "status": "delivered",
+    "status_history": [
+      {
+        "status": "placed",
+        "at": {
+          "$date": "2026-01-01T09:00:00Z"
+        },
+        "note": null
+      },
+      {
+        "status": "delivered",
+        "at": {
+          "$date": "2026-01-01T10:00:00Z"
+        },
+        "note": null
+      }
+    ],
+    "items": [
+      {
+        "product_id": "FXSKU01",
+        "qty": 2,
+        "unit_price_paise": 2800,
+        "line_total_paise": 5600,
+        "allocations": [
+          {
+            "batch_id": "FXB001",
+            "qty": 2
+          }
+        ]
+      }
+    ],
+    "order_total_paise": 5600,
+    "cancellation": null,
+    "rider_id": null
+  },
+  {
+    "_id": "FXO902",
+    "customer_id": "FXCUST_DOES_NOT_EXIST",
+    "store_id": "FXDS01",
+    "address_id": "ADDR1",
+    "placed_at": {
+      "$date": "2026-01-02T09:00:00Z"
+    },
+    "status": "delivered",
+    "status_history": [
+      {
+        "status": "placed",
+        "at": {
+          "$date": "2026-01-02T09:00:00Z"
+        },
+        "note": null
+      },
+      {
+        "status": "delivered",
+        "at": {
+          "$date": "2026-01-02T10:00:00Z"
+        },
+        "note": null
+      }
+    ],
+    "items": [
+      {
+        "product_id": "FXSKU01",
+        "qty": 1,
+        "unit_price_paise": 2800,
+        "line_total_paise": 2800,
+        "allocations": [
+          {
+            "batch_id": "FXB001",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "order_total_paise": 2800,
+    "cancellation": null,
+    "rider_id": null
+  },
+  {
+    "_id": "FXO903",
+    "customer_id": "FXCUST01",
+    "store_id": "FXDS01",
+    "address_id": "ADDR1",
+    "placed_at": {
+      "$date": "2026-01-02T09:00:00Z"
+    },
+    "status": "delivered",
+    "status_history": [
+      {
+        "status": "placed",
+        "at": {
+          "$date": "2026-01-02T09:00:00Z"
+        },
+        "note": null
+      },
+      {
+        "status": "delivered",
+        "at": {
+          "$date": "2026-01-02T10:00:00Z"
+        },
+        "note": null
+      }
+    ],
+    "items": [
+      {
+        "product_id": "FXSKU01",
+        "qty": 1,
+        "unit_price_paise": 2800,
+        "line_total_paise": 2800,
+        "allocations": [
+          {
+            "batch_id": "FXB904",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "order_total_paise": 2800,
+    "cancellation": null,
+    "rider_id": null
+  },
+  {
+    "_id": "FXO904",
+    "customer_id": "FXCUST01",
+    "store_id": "FXDS01",
+    "address_id": "ADDR1",
+    "placed_at": {
+      "$date": "2026-01-03T09:00:00Z"
+    },
+    "status": "delivered",
+    "status_history": [
+      {
+        "status": "placed",
+        "at": {
+          "$date": "2026-01-03T09:00:00Z"
+        },
+        "note": null
+      },
+      {
+        "status": "delivered",
+        "at": {
+          "$date": "2026-01-03T10:00:00Z"
+        },
+        "note": null
+      }
+    ],
+    "items": [
+      {
+        "product_id": "FXSKU01",
+        "qty": 1,
+        "unit_price_paise": 2800,
+        "line_total_paise": 2800,
+        "allocations": [
+          {
+            "batch_id": "FXB905",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "order_total_paise": 2800,
+    "cancellation": null,
+    "rider_id": null
+  }
+]

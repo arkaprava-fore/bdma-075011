@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "FXDS01",
+    "name": "Test Dark Store",
+    "city": "Delhi",
+    "locality": "Test Locality",
+    "lat": 28.63,
+    "lng": 77.21,
+    "delivery_radius_km": 3.5,
+    "operating_hours": {
+      "open": "07:00",
+      "close": "23:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  },
+  {
+    "_id": "FXDS02",
+    "name": "Other Test Dark Store",
+    "city": "Gurugram",
+    "locality": "Other Locality",
+    "lat": 28.49,
+    "lng": 77.08,
+    "delivery_radius_km": 4.0,
+    "operating_hours": {
+      "open": "07:00",
+      "close": "23:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  }
+]

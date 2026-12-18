@@ -1,0 +1,89 @@
+Dropping existing database 'dark_batch' (if any) for a predictable rerun...
+customers: staging=350 -> clean=350 (rejected=0)
+products: staging=37 -> clean=37 (rejected=0)
+dark_stores: staging=6 -> clean=6 (rejected=0)
+suppliers: staging=7 -> clean=7 (rejected=0)
+riders: staging=32 -> clean=32 (rejected=0)
+purchase_orders: staging=2371 -> clean=2371 (rejected=0)
+inventory_batches: staging=2341 -> clean=2341 (rejected=0)
+inventory_movements: staging=6174 -> clean=6174 (rejected=0)
+orders: staging=1052 -> clean=1052 (rejected=0)
+payments: staging=903 -> clean=903 (rejected=0)
+deliveries: staging=885 -> clean=885 (rejected=0)
+returns_refunds: staging=61 -> clean=61 (rejected=0)
+
+=== Clean build summary (before/after) ===
+[
+  {
+    collection: 'customers',
+    before_count: 350,
+    after_count: 350,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'products',
+    before_count: 37,
+    after_count: 37,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'dark_stores',
+    before_count: 6,
+    after_count: 6,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'suppliers',
+    before_count: 7,
+    after_count: 7,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'riders',
+    before_count: 32,
+    after_count: 32,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'purchase_orders',
+    before_count: 2371,
+    after_count: 2371,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'inventory_batches',
+    before_count: 2341,
+    after_count: 2341,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'inventory_movements',
+    before_count: 6174,
+    after_count: 6174,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'orders',
+    before_count: 1052,
+    after_count: 1052,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'payments',
+    before_count: 903,
+    after_count: 903,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'deliveries',
+    before_count: 885,
+    after_count: 885,
+    rejected_by_validator: 0
+  },
+  {
+    collection: 'returns_refunds',
+    before_count: 61,
+    after_count: 61,
+    rejected_by_validator: 0
+  }
+]

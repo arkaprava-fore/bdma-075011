@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "order_target": 1000,
+  "start_date": "2026-01-01",
+  "end_date": "2026-06-30",
+  "demo_case": {
+    "product_id": "SKU0001",
+    "store_id": "DS001",
+    "batch_id": "B001",
+    "order_id": "O0001",
+    "received_qty": 20,
+    "dispatched_qty": 2,
+    "expected_remaining": 18
+  },
+  "row_counts": {
+    "customers": 350,
+    "products": 37,
+    "dark_stores": 6,
+    "suppliers": 7,
+    "riders": 32,
+    "purchase_orders": 2371,
+    "inventory_batches": 2341,
+    "inventory_movements": 6174,
+    "orders": 1052,
+    "payments": 903,
+    "deliveries": 885,
+    "returns_refunds": 61
+  }
+}

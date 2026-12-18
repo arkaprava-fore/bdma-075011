@@ -1,0 +1,29 @@
+{
+  "label": "SEPARATELY LABELLED TEST FIXTURE - deliberately malformed records. NOT part of the real Dark Batch dataset. Used only to demonstrate that scripts/04_data_quality_checks.js catches each seeded problem.",
+  "seeded_issues": [
+    "1. duplicate_ids: FXB901/FXB902 both claim purchase_order_id=FXPO001, po_line_index=0",
+    "2. nulls: FXCUST902.name is null",
+    "3. type_mismatch: FXSKU902.unit_price_paise is a string, not an int",
+    "4. inconsistent_categories: FXSKU903.category = 'Furniture' (not an allowed category)",
+    "5. invalid_ranges_dates: FXB903.expiry_at is before its received_at; current_units is negative",
+    "6. broken_references: FXO902.customer_id does not exist in customers",
+    "7. mismatched_store_sku_allocations: FXO903 (store FXDS01) allocates from FXB904 (store FXDS02)",
+    "8. expired_allocations: FXO904 allocates from FXB905, which expired before the order was placed",
+    "9. negative_available_stock: FXB906 has reserved_units (8) > current_units (5)",
+    "10. unreconciled_stock_totals: FXB907.current_units (15) != sum of its own movements (18)",
+    "11. unreconciled_payment_totals: FXRET901 and FXRET902 total 8000 paise against 5600 captured",
+    "NOTE: FXB903 (rule 5) also trips rule 9 and rule 10, not just rule 10: its negative current_units makes available stock (current_units - reserved_units) negative even with reserved_units=0, and having no movements at all against a non-zero stated balance is inherently unreconciled too. This three-way overlap on one corrupt record is intentional and realistic, not a bug - the quality-check totals above (13 raw hits across all rules, 11 distinct seeded issues once overlaps are counted once) reflect this correctly."
+  ],
+  "row_counts": {
+    "customers": 2,
+    "products": 3,
+    "dark_stores": 2,
+    "suppliers": 1,
+    "purchase_orders": 1,
+    "inventory_batches": 8,
+    "inventory_movements": 9,
+    "orders": 4,
+    "payments": 1,
+    "returns_refunds": 2
+  }
+}

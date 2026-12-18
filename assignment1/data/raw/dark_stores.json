@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "DS001",
+    "name": "Connaught Place Dark Store",
+    "city": "Delhi",
+    "locality": "Connaught Place",
+    "lat": 28.6315,
+    "lng": 77.2167,
+    "delivery_radius_km": 3.5,
+    "operating_hours": {
+      "open": "07:00",
+      "close": "23:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  },
+  {
+    "_id": "DS002",
+    "name": "Cyber City Dark Store",
+    "city": "Gurugram",
+    "locality": "DLF Cyber City",
+    "lat": 28.495,
+    "lng": 77.089,
+    "delivery_radius_km": 4.0,
+    "operating_hours": {
+      "open": "07:00",
+      "close": "23:30",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  },
+  {
+    "_id": "DS003",
+    "name": "Sector 62 Dark Store",
+    "city": "Noida",
+    "locality": "Sector 62",
+    "lat": 28.627,
+    "lng": 77.365,
+    "delivery_radius_km": 4.0,
+    "operating_hours": {
+      "open": "07:00",
+      "close": "23:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  },
+  {
+    "_id": "DS004",
+    "name": "Raj Nagar Dark Store",
+    "city": "Ghaziabad",
+    "locality": "Raj Nagar Extension",
+    "lat": 28.678,
+    "lng": 77.453,
+    "delivery_radius_km": 4.5,
+    "operating_hours": {
+      "open": "07:30",
+      "close": "22:30",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  },
+  {
+    "_id": "DS005",
+    "name": "NIT Dark Store",
+    "city": "Faridabad",
+    "locality": "NIT",
+    "lat": 28.367,
+    "lng": 77.31,
+    "delivery_radius_km": 4.0,
+    "operating_hours": {
+      "open": "07:30",
+      "close": "22:30",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  },
+  {
+    "_id": "DS006",
+    "name": "Dwarka Dark Store",
+    "city": "Delhi",
+    "locality": "Dwarka Sector 12",
+    "lat": 28.589,
+    "lng": 77.045,
+    "delivery_radius_km": 3.5,
+    "operating_hours": {
+      "open": "07:00",
+      "close": "23:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "is_active": true
+  }
+]

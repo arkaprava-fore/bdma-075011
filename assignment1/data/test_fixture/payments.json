@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "FXPAY001",
+    "order_id": "FXO001",
+    "amount_paise": 5600,
+    "method": "UPI",
+    "status": "captured",
+    "attempted_at": {
+      "$date": "2026-01-01T09:00:00Z"
+    },
+    "captured_at": {
+      "$date": "2026-01-01T09:01:00Z"
+    },
+    "failure_reason": null
+  }
+]

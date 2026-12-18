@@ -1,0 +1,66 @@
+Dropping existing database 'dark_batch_staging' (if any) for a predictable rerun...
+  loaded customers: 350 documents
+  loaded products: 37 documents
+  loaded dark_stores: 6 documents
+  loaded suppliers: 7 documents
+  loaded riders: 32 documents
+  loaded purchase_orders: 2371 documents
+  loaded inventory_batches: 2341 documents
+  loaded inventory_movements: 6174 documents
+  loaded orders: 1052 documents
+  loaded payments: 903 documents
+  loaded deliveries: 885 documents
+  loaded returns_refunds: 61 documents
+
+=== Staging load summary ===
+[
+  {
+    collection: 'customers',
+    inserted: 350
+  },
+  {
+    collection: 'products',
+    inserted: 37
+  },
+  {
+    collection: 'dark_stores',
+    inserted: 6
+  },
+  {
+    collection: 'suppliers',
+    inserted: 7
+  },
+  {
+    collection: 'riders',
+    inserted: 32
+  },
+  {
+    collection: 'purchase_orders',
+    inserted: 2371
+  },
+  {
+    collection: 'inventory_batches',
+    inserted: 2341
+  },
+  {
+    collection: 'inventory_movements',
+    inserted: 6174
+  },
+  {
+    collection: 'orders',
+    inserted: 1052
+  },
+  {
+    collection: 'payments',
+    inserted: 903
+  },
+  {
+    collection: 'deliveries',
+    inserted: 885
+  },
+  {
+    collection: 'returns_refunds',
+    inserted: 61
+  }
+]
+Total documents inserted into dark_batch_staging: 14219

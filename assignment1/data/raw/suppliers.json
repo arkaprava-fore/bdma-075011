@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "SUP001",
+    "name": "NCR Dairy Distributors",
+    "category_focus": [
+      "Dairy"
+    ],
+    "contact_phone": "+91-11-42867825",
+    "lead_time_days": 1,
+    "is_active": true
+  },
+  {
+    "_id": "SUP002",
+    "name": "Fresh Farm Produce Co.",
+    "category_focus": [
+      "Fruits & Vegetables"
+    ],
+    "contact_phone": "+91-11-41419610",
+    "lead_time_days": 1,
+    "is_active": true
+  },
+  {
+    "_id": "SUP003",
+    "name": "Metro Snacks & Beverages",
+    "category_focus": [
+      "Snacks",
+      "Beverages"
+    ],
+    "contact_phone": "+91-11-45614226",
+    "lead_time_days": 2,
+    "is_active": true
+  },
+  {
+    "_id": "SUP004",
+    "name": "CarePlus FMCG Supply",
+    "category_focus": [
+      "Personal Care",
+      "Household"
+    ],
+    "contact_phone": "+91-11-45108603",
+    "lead_time_days": 3,
+    "is_active": true
+  },
+  {
+    "_id": "SUP005",
+    "name": "Daily Bakehouse Supplies",
+    "category_focus": [
+      "Bakery"
+    ],
+    "contact_phone": "+91-11-44744854",
+    "lead_time_days": 1,
+    "is_active": true
+  },
+  {
+    "_id": "SUP006",
+    "name": "ColdChain Frozen Foods",
+    "category_focus": [
+      "Frozen"
+    ],
+    "contact_phone": "+91-11-43341057",
+    "lead_time_days": 2,
+    "is_active": true
+  },
+  {
+    "_id": "SUP007",
+    "name": "Staple Grains Wholesale",
+    "category_focus": [
+      "Staples"
+    ],
+    "contact_phone": "+91-11-42719583",
+    "lead_time_days": 3,
+    "is_active": true
+  }
+]

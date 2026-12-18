@@ -1,0 +1,1138 @@
+[
+  {
+    "_id": "RET00001",
+    "order_id": "O0002",
+    "payment_id": "PAY00002",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-01-01T18:14:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 68500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-01T20:14:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00002",
+    "order_id": "O0022",
+    "payment_id": "PAY00020",
+    "type": "return_and_refund",
+    "reason": "missing item",
+    "requested_at": {
+      "$date": "2026-01-05T08:33:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0025",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 11000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-05T14:33:30Z"
+    },
+    "restock_batch_id": "B136"
+  },
+  {
+    "_id": "RET00003",
+    "order_id": "O0054",
+    "payment_id": "PAY00045",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-01-10T13:48:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 41000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-10T14:48:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00004",
+    "order_id": "O0072",
+    "payment_id": "PAY00063",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-01-12T07:21:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 30000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-12T09:21:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00005",
+    "order_id": "O0076",
+    "payment_id": "PAY00067",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-01-13T15:15:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0016",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 4500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-13T21:15:30Z"
+    },
+    "restock_batch_id": "B164"
+  },
+  {
+    "_id": "RET00006",
+    "order_id": "O0078",
+    "payment_id": "PAY00069",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-01-12T13:28:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 32400,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-12T14:28:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00007",
+    "order_id": "O0089",
+    "payment_id": "PAY00078",
+    "type": "return_and_refund",
+    "reason": "quality issue",
+    "requested_at": {
+      "$date": "2026-01-16T06:55:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0017",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 11000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-16T12:55:30Z"
+    },
+    "restock_batch_id": "B128"
+  },
+  {
+    "_id": "RET00008",
+    "order_id": "O0101",
+    "payment_id": "PAY00090",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-01-16T08:26:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 12000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-16T09:26:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00009",
+    "order_id": "O0137",
+    "payment_id": "PAY00121",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-01-23T10:34:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 18000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-23T12:34:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00010",
+    "order_id": "O0147",
+    "payment_id": "PAY00128",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-01-25T08:04:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 10100,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-25T09:04:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00011",
+    "order_id": "O0148",
+    "payment_id": "PAY00129",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-01-25T04:39:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 70500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-25T05:39:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00012",
+    "order_id": "O0150",
+    "payment_id": "PAY00131",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-01-25T17:49:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 38000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-25T19:49:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00013",
+    "order_id": "O0156",
+    "payment_id": "PAY00134",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-01-26T13:13:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 10900,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-26T14:13:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00014",
+    "order_id": "O0160",
+    "payment_id": "PAY00138",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-01-28T15:20:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 33000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-01-28T17:20:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00015",
+    "order_id": "O0196",
+    "payment_id": "PAY00169",
+    "type": "return_and_refund",
+    "reason": "damaged item",
+    "requested_at": {
+      "$date": "2026-02-04T04:37:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0013",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 3000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-02-04T10:37:30Z"
+    },
+    "restock_batch_id": "B087"
+  },
+  {
+    "_id": "RET00016",
+    "order_id": "O0215",
+    "payment_id": "PAY00185",
+    "type": "return_and_refund",
+    "reason": "quality issue",
+    "requested_at": {
+      "$date": "2026-02-07T00:52:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0027",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 8000,
+    "refund_status": "pending",
+    "processed_at": null,
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00017",
+    "order_id": "O0227",
+    "payment_id": "PAY00196",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-02-09T04:56:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0030",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 3500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-02-09T10:56:30Z"
+    },
+    "restock_batch_id": "B610"
+  },
+  {
+    "_id": "RET00018",
+    "order_id": "O0254",
+    "payment_id": "PAY00217",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-02-14T11:35:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 23500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-02-14T13:35:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00019",
+    "order_id": "O0262",
+    "payment_id": "PAY00225",
+    "type": "return_and_refund",
+    "reason": "damaged item",
+    "requested_at": {
+      "$date": "2026-02-16T22:43:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0029",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 4500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-02-17T04:43:30Z"
+    },
+    "restock_batch_id": "B708"
+  },
+  {
+    "_id": "RET00020",
+    "order_id": "O0275",
+    "payment_id": "PAY00238",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-02-17T23:37:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0036",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 15000,
+    "refund_status": "pending",
+    "processed_at": null,
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00021",
+    "order_id": "O0321",
+    "payment_id": "PAY00274",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-02-24T02:15:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 28500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-02-24T03:15:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00022",
+    "order_id": "O0340",
+    "payment_id": "PAY00287",
+    "type": "return_and_refund",
+    "reason": "damaged item",
+    "requested_at": {
+      "$date": "2026-02-28T00:59:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0006",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 4000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-02-28T06:59:30Z"
+    },
+    "restock_batch_id": "B810"
+  },
+  {
+    "_id": "RET00023",
+    "order_id": "O0342",
+    "payment_id": "PAY00288",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-02-26T09:59:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 5000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-02-26T10:59:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00024",
+    "order_id": "O0411",
+    "payment_id": "PAY00343",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-03-10T21:48:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0015",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 5600,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-11T03:48:30Z"
+    },
+    "restock_batch_id": "B126"
+  },
+  {
+    "_id": "RET00025",
+    "order_id": "O0461",
+    "payment_id": "PAY00389",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-03-17T11:50:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 13500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-17T12:50:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00026",
+    "order_id": "O0490",
+    "payment_id": "PAY00413",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-03-24T15:01:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 2000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-24T16:01:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00027",
+    "order_id": "O0492",
+    "payment_id": "PAY00415",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-03-24T18:44:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 5500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-24T20:44:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00028",
+    "order_id": "O0493",
+    "payment_id": "PAY00416",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-03-25T20:00:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0013",
+        "qty": 2
+      }
+    ],
+    "refund_amount_paise": 6000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-26T02:00:30Z"
+    },
+    "restock_batch_id": "B161"
+  },
+  {
+    "_id": "RET00029",
+    "order_id": "O0505",
+    "payment_id": "PAY00427",
+    "type": "return_and_refund",
+    "reason": "quality issue",
+    "requested_at": {
+      "$date": "2026-03-27T04:24:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0014",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 4000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-27T10:24:30Z"
+    },
+    "restock_batch_id": "B162"
+  },
+  {
+    "_id": "RET00030",
+    "order_id": "O0511",
+    "payment_id": "PAY00433",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-03-27T05:32:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 20500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-27T07:32:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00031",
+    "order_id": "O0533",
+    "payment_id": "PAY00455",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-03-31T18:52:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 8600,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-03-31T20:52:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00032",
+    "order_id": "O0553",
+    "payment_id": "PAY00471",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-04-03T07:43:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 91000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-04-03T09:43:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00033",
+    "order_id": "O0557",
+    "payment_id": "PAY00475",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-04-04T05:55:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 53000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-04-04T07:55:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00034",
+    "order_id": "O0629",
+    "payment_id": "PAY00538",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-04-18T06:03:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 13700,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-04-18T07:03:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00035",
+    "order_id": "O0690",
+    "payment_id": "PAY00589",
+    "type": "return_and_refund",
+    "reason": "damaged item",
+    "requested_at": {
+      "$date": "2026-04-28T10:19:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0033",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 15000,
+    "refund_status": "pending",
+    "processed_at": null,
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00036",
+    "order_id": "O0718",
+    "payment_id": "PAY00613",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-05-02T19:31:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 5600,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-02T21:31:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00037",
+    "order_id": "O0737",
+    "payment_id": "PAY00632",
+    "type": "return_and_refund",
+    "reason": "missing item",
+    "requested_at": {
+      "$date": "2026-05-05T14:02:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0005",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 12000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-05T20:02:30Z"
+    },
+    "restock_batch_id": "B1589"
+  },
+  {
+    "_id": "RET00038",
+    "order_id": "O0738",
+    "payment_id": "PAY00633",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-05-05T06:47:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 36500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-05T07:47:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00039",
+    "order_id": "O0750",
+    "payment_id": "PAY00641",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-05-09T00:57:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0001",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 2800,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-09T06:57:30Z"
+    },
+    "restock_batch_id": "B1621"
+  },
+  {
+    "_id": "RET00040",
+    "order_id": "O0757",
+    "payment_id": "PAY00647",
+    "type": "return_and_refund",
+    "reason": "quality issue",
+    "requested_at": {
+      "$date": "2026-05-10T11:23:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0011",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 2000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-10T17:23:30Z"
+    },
+    "restock_batch_id": "B159"
+  },
+  {
+    "_id": "RET00041",
+    "order_id": "O0762",
+    "payment_id": "PAY00650",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-05-09T13:51:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 18000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-09T14:51:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00042",
+    "order_id": "O0766",
+    "payment_id": "PAY00654",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-05-10T10:11:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 26000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-10T12:11:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00043",
+    "order_id": "O0768",
+    "payment_id": "PAY00656",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-05-10T13:31:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 4000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-10T14:31:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00044",
+    "order_id": "O0781",
+    "payment_id": "PAY00669",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-05-14T16:15:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0023",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 4500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-14T22:15:30Z"
+    },
+    "restock_batch_id": "B208"
+  },
+  {
+    "_id": "RET00045",
+    "order_id": "O0790",
+    "payment_id": "PAY00677",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-05-14T06:35:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 54900,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-14T08:35:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00046",
+    "order_id": "O0791",
+    "payment_id": "PAY00678",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-05-14T13:47:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 2800,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-14T14:47:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00047",
+    "order_id": "O0798",
+    "payment_id": "PAY00685",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-05-15T03:39:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 14500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-15T04:39:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00048",
+    "order_id": "O0830",
+    "payment_id": "PAY00711",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-05-19T07:34:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 4500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-19T08:34:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00049",
+    "order_id": "O0832",
+    "payment_id": "PAY00713",
+    "type": "return_and_refund",
+    "reason": "damaged item",
+    "requested_at": {
+      "$date": "2026-05-20T16:52:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0009",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 3000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-20T22:52:30Z"
+    },
+    "restock_batch_id": "B1843"
+  },
+  {
+    "_id": "RET00050",
+    "order_id": "O0838",
+    "payment_id": "PAY00719",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-05-23T09:40:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0015",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 5600,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-23T15:40:30Z"
+    },
+    "restock_batch_id": "B200"
+  },
+  {
+    "_id": "RET00051",
+    "order_id": "O0857",
+    "payment_id": "PAY00734",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-05-25T14:15:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 9000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-05-25T16:15:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00052",
+    "order_id": "O0899",
+    "payment_id": "PAY00770",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-06-02T06:41:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 39000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-02T07:41:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00053",
+    "order_id": "O0938",
+    "payment_id": "PAY00804",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-06-11T07:57:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 4500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-11T09:57:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00054",
+    "order_id": "O0943",
+    "payment_id": "PAY00809",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-06-11T08:17:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 26500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-11T09:17:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00055",
+    "order_id": "O0962",
+    "payment_id": "PAY00825",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-06-14T15:26:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 27500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-14T17:26:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00056",
+    "order_id": "O0970",
+    "payment_id": "PAY00831",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-06-15T11:09:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 6000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-15T13:09:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00057",
+    "order_id": "O0971",
+    "payment_id": "PAY00832",
+    "type": "return_and_refund",
+    "reason": "wrong item delivered",
+    "requested_at": {
+      "$date": "2026-06-15T23:21:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0019",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 11500,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-16T05:21:30Z"
+    },
+    "restock_batch_id": "B130"
+  },
+  {
+    "_id": "RET00058",
+    "order_id": "O0997",
+    "payment_id": "PAY00854",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-06-20T16:17:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 42800,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-20T17:17:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00059",
+    "order_id": "O1009",
+    "payment_id": "PAY00866",
+    "type": "return_and_refund",
+    "reason": "damaged item",
+    "requested_at": {
+      "$date": "2026-06-24T18:17:30Z"
+    },
+    "items": [
+      {
+        "product_id": "SKU0034",
+        "qty": 1
+      }
+    ],
+    "refund_amount_paise": 12000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-25T00:17:30Z"
+    },
+    "restock_batch_id": "B108"
+  },
+  {
+    "_id": "RET00060",
+    "order_id": "O1015",
+    "payment_id": "PAY00871",
+    "type": "refund",
+    "reason": "order cancelled after payment captured",
+    "requested_at": {
+      "$date": "2026-06-24T07:36:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 10000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-24T08:36:30Z"
+    },
+    "restock_batch_id": null
+  },
+  {
+    "_id": "RET00061",
+    "order_id": "O1029",
+    "payment_id": "PAY00883",
+    "type": "refund",
+    "reason": "delivery permanently failed",
+    "requested_at": {
+      "$date": "2026-06-27T14:13:30Z"
+    },
+    "items": null,
+    "refund_amount_paise": 6000,
+    "refund_status": "processed",
+    "processed_at": {
+      "$date": "2026-06-27T16:13:30Z"
+    },
+    "restock_batch_id": null
+  }
+]

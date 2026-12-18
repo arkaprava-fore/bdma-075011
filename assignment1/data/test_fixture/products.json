@@ -1,0 +1,41 @@
+[
+  {
+    "_id": "FXSKU01",
+    "name": "Test Milk 500 ml",
+    "category": "Dairy",
+    "pack_size": "500 ml",
+    "unit_price_paise": 2800,
+    "shelf_life_days": 7,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "FXSKU902",
+    "name": "Bad Type Product",
+    "category": "Dairy",
+    "pack_size": "1 L",
+    "unit_price_paise": "4200",
+    "shelf_life_days": 7,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "FXSKU903",
+    "name": "Bad Category Product",
+    "category": "Furniture",
+    "pack_size": "1 pc",
+    "unit_price_paise": 500000,
+    "shelf_life_days": 3650,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  }
+]

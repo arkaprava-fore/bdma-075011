@@ -1,0 +1,450 @@
+[
+  {
+    "_id": "RID001",
+    "name": "Aarav Malhotra",
+    "phone": "+91-9362950628",
+    "assigned_store_id": "DS001",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID002",
+    "name": "Arjun Singh",
+    "phone": "+91-9826600539",
+    "assigned_store_id": "DS001",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID003",
+    "name": "Meera Sen",
+    "phone": "+91-9193349856",
+    "assigned_store_id": "DS001",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID004",
+    "name": "Pari Verma",
+    "phone": "+91-9131994523",
+    "assigned_store_id": "DS001",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID005",
+    "name": "Reyansh Chopra",
+    "phone": "+91-9642621108",
+    "assigned_store_id": "DS001",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID006",
+    "name": "Aarav Sen",
+    "phone": "+91-9313500298",
+    "assigned_store_id": "DS001",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID007",
+    "name": "Rahul Sen",
+    "phone": "+91-9550455977",
+    "assigned_store_id": "DS002",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID008",
+    "name": "Ira Banerjee",
+    "phone": "+91-9398704996",
+    "assigned_store_id": "DS002",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID009",
+    "name": "Arnav Mehta",
+    "phone": "+91-9849621470",
+    "assigned_store_id": "DS002",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID010",
+    "name": "Saanvi Malhotra",
+    "phone": "+91-9266944844",
+    "assigned_store_id": "DS002",
+    "shift": {
+      "start": "15:00",
+      "end": "23:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID011",
+    "name": "Arnav Joshi",
+    "phone": "+91-9209747451",
+    "assigned_store_id": "DS002",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID012",
+    "name": "Aadhya Singh",
+    "phone": "+91-9485451171",
+    "assigned_store_id": "DS002",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID013",
+    "name": "Ananya Verma",
+    "phone": "+91-9883543540",
+    "assigned_store_id": "DS003",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID014",
+    "name": "Karthik Singh",
+    "phone": "+91-9506448196",
+    "assigned_store_id": "DS003",
+    "shift": {
+      "start": "15:00",
+      "end": "23:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID015",
+    "name": "Karthik Kapoor",
+    "phone": "+91-9990566476",
+    "assigned_store_id": "DS003",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID016",
+    "name": "Priya Nair",
+    "phone": "+91-9719927151",
+    "assigned_store_id": "DS003",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID017",
+    "name": "Rahul Gupta",
+    "phone": "+91-9149203558",
+    "assigned_store_id": "DS003",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID018",
+    "name": "Arnav Kapoor",
+    "phone": "+91-9185675980",
+    "assigned_store_id": "DS004",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID019",
+    "name": "Riya Singh",
+    "phone": "+91-9508157429",
+    "assigned_store_id": "DS004",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID020",
+    "name": "Ira Nair",
+    "phone": "+91-9274648506",
+    "assigned_store_id": "DS004",
+    "shift": {
+      "start": "15:00",
+      "end": "23:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID021",
+    "name": "Myra Agarwal",
+    "phone": "+91-9819595113",
+    "assigned_store_id": "DS004",
+    "shift": {
+      "start": "15:00",
+      "end": "23:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID022",
+    "name": "Rahul Gupta",
+    "phone": "+91-9754049436",
+    "assigned_store_id": "DS004",
+    "shift": {
+      "start": "15:00",
+      "end": "23:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID023",
+    "name": "Sai Sen",
+    "phone": "+91-9882893941",
+    "assigned_store_id": "DS004",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID024",
+    "name": "Ira Reddy",
+    "phone": "+91-9389854268",
+    "assigned_store_id": "DS005",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID025",
+    "name": "Rahul Sen",
+    "phone": "+91-9335809993",
+    "assigned_store_id": "DS005",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID026",
+    "name": "Saanvi Verma",
+    "phone": "+91-9345938494",
+    "assigned_store_id": "DS005",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID027",
+    "name": "Kabir Joshi",
+    "phone": "+91-9530747414",
+    "assigned_store_id": "DS005",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID028",
+    "name": "Reyansh Banerjee",
+    "phone": "+91-9870854579",
+    "assigned_store_id": "DS006",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID029",
+    "name": "Reyansh Rao",
+    "phone": "+91-9524806516",
+    "assigned_store_id": "DS006",
+    "shift": {
+      "start": "15:00",
+      "end": "23:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID030",
+    "name": "Ira Kumar",
+    "phone": "+91-9384412919",
+    "assigned_store_id": "DS006",
+    "shift": {
+      "start": "09:00",
+      "end": "21:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID031",
+    "name": "Ayaan Sen",
+    "phone": "+91-9678722458",
+    "assigned_store_id": "DS006",
+    "shift": {
+      "start": "07:00",
+      "end": "15:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  },
+  {
+    "_id": "RID032",
+    "name": "Simran Banerjee",
+    "phone": "+91-9560027313",
+    "assigned_store_id": "DS006",
+    "shift": {
+      "start": "15:00",
+      "end": "23:00"
+    },
+    "status": "active",
+    "joined_at": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  }
+]

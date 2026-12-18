@@ -1,0 +1,483 @@
+[
+  {
+    "_id": "SKU0001",
+    "name": "Toned Milk 500 ml",
+    "category": "Dairy",
+    "pack_size": "500 ml",
+    "unit_price_paise": 2800,
+    "shelf_life_days": 7,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0002",
+    "name": "Curd Cup 400 g",
+    "category": "Dairy",
+    "pack_size": "400 g",
+    "unit_price_paise": 4500,
+    "shelf_life_days": 7,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0003",
+    "name": "Paneer 200 g",
+    "category": "Dairy",
+    "pack_size": "200 g",
+    "unit_price_paise": 8900,
+    "shelf_life_days": 7,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0004",
+    "name": "Butter 100 g",
+    "category": "Dairy",
+    "pack_size": "100 g",
+    "unit_price_paise": 5500,
+    "shelf_life_days": 7,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0005",
+    "name": "Cheese Slices 200 g",
+    "category": "Dairy",
+    "pack_size": "200 g",
+    "unit_price_paise": 12000,
+    "shelf_life_days": 7,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0006",
+    "name": "Banana 6pc",
+    "category": "Fruits & Vegetables",
+    "pack_size": "6 pc",
+    "unit_price_paise": 4000,
+    "shelf_life_days": 5,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0007",
+    "name": "Tomato 1 kg",
+    "category": "Fruits & Vegetables",
+    "pack_size": "1 kg",
+    "unit_price_paise": 3500,
+    "shelf_life_days": 5,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0008",
+    "name": "Onion 1 kg",
+    "category": "Fruits & Vegetables",
+    "pack_size": "1 kg",
+    "unit_price_paise": 3200,
+    "shelf_life_days": 5,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0009",
+    "name": "Potato 1 kg",
+    "category": "Fruits & Vegetables",
+    "pack_size": "1 kg",
+    "unit_price_paise": 3000,
+    "shelf_life_days": 5,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0010",
+    "name": "Spinach Bunch",
+    "category": "Fruits & Vegetables",
+    "pack_size": "1 bunch",
+    "unit_price_paise": 2500,
+    "shelf_life_days": 5,
+    "storage_class": "chilled",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0011",
+    "name": "Potato Chips 52 g",
+    "category": "Snacks",
+    "pack_size": "52 g",
+    "unit_price_paise": 2000,
+    "shelf_life_days": 180,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0012",
+    "name": "Namkeen Mix 200 g",
+    "category": "Snacks",
+    "pack_size": "200 g",
+    "unit_price_paise": 5000,
+    "shelf_life_days": 180,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0013",
+    "name": "Biscuits Pack",
+    "category": "Snacks",
+    "pack_size": "150 g",
+    "unit_price_paise": 3000,
+    "shelf_life_days": 180,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0014",
+    "name": "Chocolate Bar",
+    "category": "Snacks",
+    "pack_size": "40 g",
+    "unit_price_paise": 4000,
+    "shelf_life_days": 180,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0015",
+    "name": "Instant Noodles 4pk",
+    "category": "Snacks",
+    "pack_size": "280 g",
+    "unit_price_paise": 5600,
+    "shelf_life_days": 180,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0016",
+    "name": "Cola 750 ml",
+    "category": "Beverages",
+    "pack_size": "750 ml",
+    "unit_price_paise": 4500,
+    "shelf_life_days": 270,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0017",
+    "name": "Orange Juice 1 L",
+    "category": "Beverages",
+    "pack_size": "1 L",
+    "unit_price_paise": 11000,
+    "shelf_life_days": 270,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0018",
+    "name": "Packaged Water 1 L",
+    "category": "Beverages",
+    "pack_size": "1 L",
+    "unit_price_paise": 2000,
+    "shelf_life_days": 270,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0019",
+    "name": "Energy Drink 250 ml",
+    "category": "Beverages",
+    "pack_size": "250 ml",
+    "unit_price_paise": 11500,
+    "shelf_life_days": 270,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0020",
+    "name": "Tea Bags 100pc",
+    "category": "Beverages",
+    "pack_size": "250 g",
+    "unit_price_paise": 25000,
+    "shelf_life_days": 270,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0021",
+    "name": "Shampoo 180 ml",
+    "category": "Personal Care",
+    "pack_size": "180 ml",
+    "unit_price_paise": 19500,
+    "shelf_life_days": 540,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0022",
+    "name": "Toothpaste 150 g",
+    "category": "Personal Care",
+    "pack_size": "150 g",
+    "unit_price_paise": 9500,
+    "shelf_life_days": 540,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0023",
+    "name": "Soap Bar",
+    "category": "Personal Care",
+    "pack_size": "100 g",
+    "unit_price_paise": 4500,
+    "shelf_life_days": 540,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0024",
+    "name": "Hand Wash 250 ml",
+    "category": "Personal Care",
+    "pack_size": "250 ml",
+    "unit_price_paise": 12500,
+    "shelf_life_days": 540,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0025",
+    "name": "Dish Wash Liquid 500 ml",
+    "category": "Household",
+    "pack_size": "500 ml",
+    "unit_price_paise": 11000,
+    "shelf_life_days": 720,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0026",
+    "name": "Detergent 1 kg",
+    "category": "Household",
+    "pack_size": "1 kg",
+    "unit_price_paise": 15000,
+    "shelf_life_days": 720,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0027",
+    "name": "Trash Bags 30pc",
+    "category": "Household",
+    "pack_size": "30 pc",
+    "unit_price_paise": 8000,
+    "shelf_life_days": 720,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0028",
+    "name": "Tissue Box",
+    "category": "Household",
+    "pack_size": "100 pull",
+    "unit_price_paise": 6500,
+    "shelf_life_days": 720,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0029",
+    "name": "Bread 400 g",
+    "category": "Bakery",
+    "pack_size": "400 g",
+    "unit_price_paise": 4500,
+    "shelf_life_days": 3,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0030",
+    "name": "Bun Pack 6pc",
+    "category": "Bakery",
+    "pack_size": "6 pc",
+    "unit_price_paise": 3500,
+    "shelf_life_days": 3,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0031",
+    "name": "Frozen Peas 500 g",
+    "category": "Frozen",
+    "pack_size": "500 g",
+    "unit_price_paise": 6500,
+    "shelf_life_days": 120,
+    "storage_class": "frozen",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0032",
+    "name": "Frozen Paratha 5pc",
+    "category": "Frozen",
+    "pack_size": "600 g",
+    "unit_price_paise": 9000,
+    "shelf_life_days": 120,
+    "storage_class": "frozen",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0033",
+    "name": "Ice Cream Tub 500 ml",
+    "category": "Frozen",
+    "pack_size": "500 ml",
+    "unit_price_paise": 15000,
+    "shelf_life_days": 120,
+    "storage_class": "frozen",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0034",
+    "name": "Basmati Rice 1 kg",
+    "category": "Staples",
+    "pack_size": "1 kg",
+    "unit_price_paise": 12000,
+    "shelf_life_days": 365,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0035",
+    "name": "Atta 5 kg",
+    "category": "Staples",
+    "pack_size": "5 kg",
+    "unit_price_paise": 28000,
+    "shelf_life_days": 365,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0036",
+    "name": "Toor Dal 1 kg",
+    "category": "Staples",
+    "pack_size": "1 kg",
+    "unit_price_paise": 15000,
+    "shelf_life_days": 365,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  },
+  {
+    "_id": "SKU0037",
+    "name": "Cooking Oil 1 L",
+    "category": "Staples",
+    "pack_size": "1 L",
+    "unit_price_paise": 18000,
+    "shelf_life_days": 365,
+    "storage_class": "ambient",
+    "is_active": true,
+    "created_at": {
+      "$date": "2025-12-15T00:00:00Z"
+    }
+  }
+]

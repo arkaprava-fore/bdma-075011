@@ -1,0 +1,155 @@
+[
+  {
+    "_id": "FXMOV001",
+    "batch_id": "FXB001",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "receipt",
+    "qty_delta": 20,
+    "event_time": {
+      "$date": "2026-01-01T06:00:00Z"
+    },
+    "source_ref": {
+      "type": "purchase_order",
+      "id": "FXPO001"
+    },
+    "resulting_balance": 20,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV002",
+    "batch_id": "FXB001",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "dispatch",
+    "qty_delta": -2,
+    "event_time": {
+      "$date": "2026-01-01T09:00:00Z"
+    },
+    "source_ref": {
+      "type": "order",
+      "id": "FXO001"
+    },
+    "resulting_balance": 18,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV908",
+    "batch_id": "FXB901",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "receipt",
+    "qty_delta": 20,
+    "event_time": {
+      "$date": "2026-01-01T06:00:00Z"
+    },
+    "source_ref": {
+      "type": "purchase_order",
+      "id": "FXPO001"
+    },
+    "resulting_balance": 20,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV909",
+    "batch_id": "FXB902",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "receipt",
+    "qty_delta": 20,
+    "event_time": {
+      "$date": "2026-01-01T06:00:00Z"
+    },
+    "source_ref": {
+      "type": "purchase_order",
+      "id": "FXPO001"
+    },
+    "resulting_balance": 20,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV905",
+    "batch_id": "FXB904",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS02",
+    "movement_type": "receipt",
+    "qty_delta": 15,
+    "event_time": {
+      "$date": "2026-01-01T06:00:00Z"
+    },
+    "source_ref": {
+      "type": "purchase_order",
+      "id": "FXPO001"
+    },
+    "resulting_balance": 15,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV906",
+    "batch_id": "FXB905",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "receipt",
+    "qty_delta": 9,
+    "event_time": {
+      "$date": "2025-12-01T06:00:00Z"
+    },
+    "source_ref": {
+      "type": "purchase_order",
+      "id": "FXPO001"
+    },
+    "resulting_balance": 9,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV907",
+    "batch_id": "FXB906",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "receipt",
+    "qty_delta": 5,
+    "event_time": {
+      "$date": "2026-01-01T06:00:00Z"
+    },
+    "source_ref": {
+      "type": "purchase_order",
+      "id": "FXPO001"
+    },
+    "resulting_balance": 5,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV903",
+    "batch_id": "FXB907",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "receipt",
+    "qty_delta": 20,
+    "event_time": {
+      "$date": "2026-01-01T06:00:00Z"
+    },
+    "source_ref": {
+      "type": "purchase_order",
+      "id": "FXPO001"
+    },
+    "resulting_balance": 20,
+    "reason": null
+  },
+  {
+    "_id": "FXMOV904",
+    "batch_id": "FXB907",
+    "product_id": "FXSKU01",
+    "store_id": "FXDS01",
+    "movement_type": "dispatch",
+    "qty_delta": -2,
+    "event_time": {
+      "$date": "2026-01-01T09:00:00Z"
+    },
+    "source_ref": {
+      "type": "order",
+      "id": "FXO001"
+    },
+    "resulting_balance": 18,
+    "reason": null
+  }
+]
