@@ -4,11 +4,9 @@ An original MongoDB database for a **fictional** quick-commerce ("q-commerce") o
 running dark stores in Delhi NCR (Jan–Jun 2026). Covers inventory replenishment, batch
 expiry (FEFO), order fulfilment and dispatch. All data is synthetic.
 
-AI disclosure: this assignment (schema design, the Python data generator, the MongoDB
-cleaning/validation/query scripts, and this documentation) was built with the assistance
-of an AI coding assistant (Claude), working from a written project brief; the assistant
-designed the schema and built and tested the initial implementation. ChatGPT Codex
-audited and revised the checks and reran the MongoDB workflow.
+**My contribution.** I selected the Dark Batch topic, defined the project scope and submission requirements, and published the repository.
+
+**AI assistance.** I used Claude to develop and test the initial Python and MongoDB implementation. I used ChatGPT Codex to review and improve the validation checks and verify the workflow end to end.
 
 ## Tested environment versions
 
