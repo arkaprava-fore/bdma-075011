@@ -6,7 +6,9 @@ expiry (FEFO), order fulfilment and dispatch. All data is synthetic.
 
 **My contribution.** I selected the Dark Batch topic, defined the project scope and submission requirements, and published the repository.
 
-**AI assistance.** I used Claude to develop and test the initial Python and MongoDB implementation. I used ChatGPT Codex to review and improve the validation checks and verify the workflow end to end.
+## AI assistance
+
+I used Claude to develop and test the initial Python and MongoDB implementation. I used ChatGPT Codex to review and improve the validation checks and verify the workflow end to end.
 
 ## Results at a glance
 
