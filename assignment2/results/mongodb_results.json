@@ -1,0 +1,441 @@
+{
+  "mongo_version": "9.0.8",
+  "snapshot": "cfpb_2025_credit_card.csv.gz",
+  "snapshot_sha256": "fed83e716469de107bf7a9267cc43d5cf0cd1d6a4bf386e06b54d376b256e817",
+  "quality_checks": {
+    "input_rows": 89978,
+    "other_product": 0,
+    "out_of_period": 0,
+    "invalid_received_date": 0,
+    "candidate_rows": 89978,
+    "malformed_id": 0,
+    "duplicate_id": 0,
+    "trimmed_rows": 0,
+    "missing_issue": 0,
+    "missing_company": 0,
+    "missing_timely_status": 0,
+    "invalid_timely_status": 0,
+    "unknown_subproduct": 0,
+    "invalid_sent_date": 0,
+    "sent_before_received_day": 0,
+    "cleaned_rows": 89978
+  },
+  "verified": {
+    "issue_buckets": 15,
+    "company_buckets": 534,
+    "valid_documents": 89978,
+    "mismatches": 0
+  },
+  "issue_counts": [
+    {
+      "complaints": 19810,
+      "issue": "Problem with a purchase shown on your statement",
+      "share_pct": 22.0165
+    },
+    {
+      "complaints": 13735,
+      "issue": "Incorrect information on your report",
+      "share_pct": 15.2648
+    },
+    {
+      "complaints": 10805,
+      "issue": "Getting a credit card",
+      "share_pct": 12.0085
+    },
+    {
+      "complaints": 10126,
+      "issue": "Problem with a company's investigation into an existing problem",
+      "share_pct": 11.2539
+    },
+    {
+      "complaints": 8416,
+      "issue": "Other features, terms, or problems",
+      "share_pct": 9.3534
+    },
+    {
+      "complaints": 7836,
+      "issue": "Fees or interest",
+      "share_pct": 8.7088
+    },
+    {
+      "complaints": 6224,
+      "issue": "Closing your account",
+      "share_pct": 6.9172
+    },
+    {
+      "complaints": 4596,
+      "issue": "Problem when making payments",
+      "share_pct": 5.1079
+    },
+    {
+      "complaints": 3105,
+      "issue": "Advertising and marketing, including promotional offers",
+      "share_pct": 3.4508
+    },
+    {
+      "complaints": 3020,
+      "issue": "Trouble using your card",
+      "share_pct": 3.3564
+    },
+    {
+      "complaints": 1233,
+      "issue": "Struggling to pay your bill",
+      "share_pct": 1.3703
+    },
+    {
+      "complaints": 744,
+      "issue": "Improper use of your report",
+      "share_pct": 0.8269
+    },
+    {
+      "complaints": 187,
+      "issue": "Credit monitoring or identity theft protection services",
+      "share_pct": 0.2078
+    },
+    {
+      "complaints": 92,
+      "issue": "Problem with fraud alerts or security freezes",
+      "share_pct": 0.1022
+    },
+    {
+      "complaints": 49,
+      "issue": "Unable to get your credit report or credit score",
+      "share_pct": 0.0545
+    }
+  ],
+  "response_counts": {
+    "on_time": 89633,
+    "late": 345,
+    "unknown": 0
+  },
+  "overall_late_pct": 0.3834,
+  "missing_company_known": 0,
+  "missing_company_late": 0,
+  "threshold": 250,
+  "ranking_covered_known": 84228,
+  "ranking_covered_late": 153,
+  "company_ranking": [
+    {
+      "known": 530,
+      "late": 42,
+      "company": "Block, Inc.",
+      "late_pct": 7.9245
+    },
+    {
+      "known": 4714,
+      "late": 51,
+      "company": "AMERICAN EXPRESS COMPANY",
+      "late_pct": 1.0819
+    },
+    {
+      "known": 310,
+      "late": 2,
+      "company": "Self Financial Inc.",
+      "late_pct": 0.6452
+    },
+    {
+      "known": 339,
+      "late": 2,
+      "company": "Avant Holding Company, Inc.",
+      "late_pct": 0.59
+    },
+    {
+      "known": 1006,
+      "late": 5,
+      "company": "CLGF Holdco 1, LLC",
+      "late_pct": 0.497
+    },
+    {
+      "known": 4142,
+      "late": 20,
+      "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "late_pct": 0.4829
+    },
+    {
+      "known": 6570,
+      "late": 29,
+      "company": "SYNCHRONY FINANCIAL",
+      "late_pct": 0.4414
+    },
+    {
+      "known": 277,
+      "late": 1,
+      "company": "FIRST NATIONAL BANK OF OMAHA",
+      "late_pct": 0.361
+    },
+    {
+      "known": 9923,
+      "late": 1,
+      "company": "CAPITAL ONE FINANCIAL CORPORATION",
+      "late_pct": 0.0101
+    },
+    {
+      "known": 307,
+      "late": 0,
+      "company": "Affirm Holdings, Inc",
+      "late_pct": 0
+    },
+    {
+      "known": 607,
+      "late": 0,
+      "company": "Atlanticus Services Corporation",
+      "late_pct": 0
+    },
+    {
+      "known": 2248,
+      "late": 0,
+      "company": "BARCLAYS BANK DELAWARE",
+      "late_pct": 0
+    },
+    {
+      "known": 3006,
+      "late": 0,
+      "company": "Bread Financial Holdings, Inc.",
+      "late_pct": 0
+    },
+    {
+      "known": 8620,
+      "late": 0,
+      "company": "CITIBANK, N.A.",
+      "late_pct": 0
+    },
+    {
+      "known": 678,
+      "late": 0,
+      "company": "Chime Financial Inc",
+      "late_pct": 0
+    },
+    {
+      "known": 368,
+      "late": 0,
+      "company": "Continental Finance Company, LLC",
+      "late_pct": 0
+    },
+    {
+      "known": 2830,
+      "late": 0,
+      "company": "DISCOVER BANK",
+      "late_pct": 0
+    },
+    {
+      "known": 8358,
+      "late": 0,
+      "company": "EQUIFAX, INC.",
+      "late_pct": 0
+    },
+    {
+      "known": 6247,
+      "late": 0,
+      "company": "Experian Information Solutions Inc.",
+      "late_pct": 0
+    },
+    {
+      "known": 2357,
+      "late": 0,
+      "company": "GOLDMAN SACHS BANK USA",
+      "late_pct": 0
+    },
+    {
+      "known": 5951,
+      "late": 0,
+      "company": "JPMORGAN CHASE & CO.",
+      "late_pct": 0
+    },
+    {
+      "known": 1288,
+      "late": 0,
+      "company": "NAVY FEDERAL CREDIT UNION",
+      "late_pct": 0
+    },
+    {
+      "known": 375,
+      "late": 0,
+      "company": "Paypal Holdings, Inc",
+      "late_pct": 0
+    },
+    {
+      "known": 269,
+      "late": 0,
+      "company": "Resurgent Capital Services L.P.",
+      "late_pct": 0
+    },
+    {
+      "known": 303,
+      "late": 0,
+      "company": "Synovus Bank",
+      "late_pct": 0
+    },
+    {
+      "known": 1191,
+      "late": 0,
+      "company": "TD BANK US HOLDING COMPANY",
+      "late_pct": 0
+    },
+    {
+      "known": 6600,
+      "late": 0,
+      "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "late_pct": 0
+    },
+    {
+      "known": 286,
+      "late": 0,
+      "company": "TRUIST FINANCIAL CORPORATION",
+      "late_pct": 0
+    },
+    {
+      "known": 1423,
+      "late": 0,
+      "company": "U.S. BANCORP",
+      "late_pct": 0
+    },
+    {
+      "known": 386,
+      "late": 0,
+      "company": "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+      "late_pct": 0
+    },
+    {
+      "known": 2719,
+      "late": 0,
+      "company": "WELLS FARGO & COMPANY",
+      "late_pct": 0
+    }
+  ],
+  "by_late_volume": [
+    {
+      "known": 4714,
+      "late": 51,
+      "company": "AMERICAN EXPRESS COMPANY",
+      "late_pct": 1.0819
+    },
+    {
+      "known": 530,
+      "late": 42,
+      "company": "Block, Inc.",
+      "late_pct": 7.9245
+    },
+    {
+      "known": 6570,
+      "late": 29,
+      "company": "SYNCHRONY FINANCIAL",
+      "late_pct": 0.4414
+    },
+    {
+      "known": 168,
+      "late": 25,
+      "company": "Klarna AB",
+      "late_pct": 14.881
+    },
+    {
+      "known": 4142,
+      "late": 20,
+      "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "late_pct": 0.4829
+    },
+    {
+      "known": 19,
+      "late": 19,
+      "company": "Capital Accounts, LLC",
+      "late_pct": 100
+    },
+    {
+      "known": 147,
+      "late": 12,
+      "company": "Portfolio Recovery Associates, LLC",
+      "late_pct": 8.1633
+    },
+    {
+      "known": 116,
+      "late": 12,
+      "company": "FinCo Services Inc DBA Current",
+      "late_pct": 10.3448
+    },
+    {
+      "known": 27,
+      "late": 10,
+      "company": "Imprint Payments, Inc.",
+      "late_pct": 37.037
+    },
+    {
+      "known": 48,
+      "late": 8,
+      "company": "TomoCredit Inc.",
+      "late_pct": 16.6667
+    }
+  ],
+  "sensitivity": [
+    {
+      "floor": 100,
+      "companies": 47,
+      "leaders": [
+        {
+          "known": 168,
+          "late": 25,
+          "company": "Klarna AB",
+          "late_pct": 14.881
+        },
+        {
+          "known": 116,
+          "late": 12,
+          "company": "FinCo Services Inc DBA Current",
+          "late_pct": 10.3448
+        },
+        {
+          "known": 147,
+          "late": 12,
+          "company": "Portfolio Recovery Associates, LLC",
+          "late_pct": 8.1633
+        }
+      ]
+    },
+    {
+      "floor": 250,
+      "companies": 31,
+      "leaders": [
+        {
+          "known": 530,
+          "late": 42,
+          "company": "Block, Inc.",
+          "late_pct": 7.9245
+        },
+        {
+          "known": 4714,
+          "late": 51,
+          "company": "AMERICAN EXPRESS COMPANY",
+          "late_pct": 1.0819
+        },
+        {
+          "known": 310,
+          "late": 2,
+          "company": "Self Financial Inc.",
+          "late_pct": 0.6452
+        }
+      ]
+    },
+    {
+      "floor": 500,
+      "companies": 21,
+      "leaders": [
+        {
+          "known": 530,
+          "late": 42,
+          "company": "Block, Inc.",
+          "late_pct": 7.9245
+        },
+        {
+          "known": 4714,
+          "late": 51,
+          "company": "AMERICAN EXPRESS COMPANY",
+          "late_pct": 1.0819
+        },
+        {
+          "known": 1006,
+          "late": 5,
+          "company": "CLGF Holdco 1, LLC",
+          "late_pct": 0.497
+        }
+      ]
+    }
+  ]
+}

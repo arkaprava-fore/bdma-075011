@@ -1,0 +1,380 @@
+{
+  "engine": "DuckDB 2.0.1",
+  "snapshot_sha256": "fed83e716469de107bf7a9267cc43d5cf0cd1d6a4bf386e06b54d376b256e817",
+  "verified": {
+    "documents": 89978,
+    "issue_buckets": 15,
+    "company_buckets": 534,
+    "mismatches": 0
+  },
+  "response_counts": {
+    "on_time": 89633,
+    "late": 345,
+    "unknown": 0
+  },
+  "issue_counts": [
+    {
+      "issue": "Problem with a purchase shown on your statement",
+      "complaints": 19810,
+      "share_pct": 22.016492920491675
+    },
+    {
+      "issue": "Incorrect information on your report",
+      "complaints": 13735,
+      "share_pct": 15.264842517059726
+    },
+    {
+      "issue": "Getting a credit card",
+      "complaints": 10805,
+      "share_pct": 12.008490964457978
+    },
+    {
+      "issue": "Problem with a company's investigation into an existing problem",
+      "complaints": 10126,
+      "share_pct": 11.25386205516904
+    },
+    {
+      "issue": "Other features, terms, or problems",
+      "complaints": 8416,
+      "share_pct": 9.353397497165973
+    },
+    {
+      "issue": "Fees or interest",
+      "complaints": 7836,
+      "share_pct": 8.708795483340372
+    },
+    {
+      "issue": "Closing your account",
+      "complaints": 6224,
+      "share_pct": 6.917246438018182
+    },
+    {
+      "issue": "Problem when making payments",
+      "complaints": 4596,
+      "share_pct": 5.107915268176665
+    },
+    {
+      "issue": "Advertising and marketing, including promotional offers",
+      "complaints": 3105,
+      "share_pct": 3.4508435395318857
+    },
+    {
+      "issue": "Trouble using your card",
+      "complaints": 3020,
+      "share_pct": 3.356376003022961
+    },
+    {
+      "issue": "Struggling to pay your bill",
+      "complaints": 1233,
+      "share_pct": 1.370334970770633
+    },
+    {
+      "issue": "Improper use of your report",
+      "complaints": 744,
+      "share_pct": 0.8268687901487031
+    },
+    {
+      "issue": "Credit monitoring or identity theft protection services",
+      "complaints": 187,
+      "share_pct": 0.2078285803196337
+    },
+    {
+      "issue": "Problem with fraud alerts or security freezes",
+      "complaints": 92,
+      "share_pct": 0.10224721598612994
+    },
+    {
+      "issue": "Unable to get your credit report or credit score",
+      "complaints": 49,
+      "share_pct": 0.05445775634043878
+    }
+  ],
+  "rate_ranking_250": [
+    {
+      "company": "Block, Inc.",
+      "known": 530,
+      "late": 42,
+      "late_pct": 7.9245283018867925
+    },
+    {
+      "company": "AMERICAN EXPRESS COMPANY",
+      "known": 4714,
+      "late": 51,
+      "late_pct": 1.0818837505303351
+    },
+    {
+      "company": "Self Financial Inc.",
+      "known": 310,
+      "late": 2,
+      "late_pct": 0.6451612903225806
+    },
+    {
+      "company": "Avant Holding Company, Inc.",
+      "known": 339,
+      "late": 2,
+      "late_pct": 0.5899705014749262
+    },
+    {
+      "company": "CLGF Holdco 1, LLC",
+      "known": 1006,
+      "late": 5,
+      "late_pct": 0.4970178926441352
+    },
+    {
+      "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "known": 4142,
+      "late": 20,
+      "late_pct": 0.48285852245292127
+    },
+    {
+      "company": "SYNCHRONY FINANCIAL",
+      "known": 6570,
+      "late": 29,
+      "late_pct": 0.441400304414003
+    },
+    {
+      "company": "FIRST NATIONAL BANK OF OMAHA",
+      "known": 277,
+      "late": 1,
+      "late_pct": 0.36101083032490977
+    },
+    {
+      "company": "CAPITAL ONE FINANCIAL CORPORATION",
+      "known": 9923,
+      "late": 1,
+      "late_pct": 0.01007759750075582
+    },
+    {
+      "company": "Affirm Holdings, Inc",
+      "known": 307,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Atlanticus Services Corporation",
+      "known": 607,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "BARCLAYS BANK DELAWARE",
+      "known": 2248,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Bread Financial Holdings, Inc.",
+      "known": 3006,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "CITIBANK, N.A.",
+      "known": 8620,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Chime Financial Inc",
+      "known": 678,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Continental Finance Company, LLC",
+      "known": 368,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "DISCOVER BANK",
+      "known": 2830,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "EQUIFAX, INC.",
+      "known": 8358,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Experian Information Solutions Inc.",
+      "known": 6247,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "GOLDMAN SACHS BANK USA",
+      "known": 2357,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "JPMORGAN CHASE & CO.",
+      "known": 5951,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "NAVY FEDERAL CREDIT UNION",
+      "known": 1288,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Paypal Holdings, Inc",
+      "known": 375,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Resurgent Capital Services L.P.",
+      "known": 269,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "Synovus Bank",
+      "known": 303,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "TD BANK US HOLDING COMPANY",
+      "known": 1191,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "known": 6600,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "TRUIST FINANCIAL CORPORATION",
+      "known": 286,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "U.S. BANCORP",
+      "known": 1423,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+      "known": 386,
+      "late": 0,
+      "late_pct": 0.0
+    },
+    {
+      "company": "WELLS FARGO & COMPANY",
+      "known": 2719,
+      "late": 0,
+      "late_pct": 0.0
+    }
+  ],
+  "by_late_volume": [
+    {
+      "company": "AMERICAN EXPRESS COMPANY",
+      "known": 4714,
+      "late": 51,
+      "late_pct": 1.0818837505303351
+    },
+    {
+      "company": "Block, Inc.",
+      "known": 530,
+      "late": 42,
+      "late_pct": 7.9245283018867925
+    },
+    {
+      "company": "SYNCHRONY FINANCIAL",
+      "known": 6570,
+      "late": 29,
+      "late_pct": 0.441400304414003
+    },
+    {
+      "company": "Klarna AB",
+      "known": 168,
+      "late": 25,
+      "late_pct": 14.880952380952381
+    },
+    {
+      "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "known": 4142,
+      "late": 20,
+      "late_pct": 0.48285852245292127
+    },
+    {
+      "company": "Capital Accounts, LLC",
+      "known": 19,
+      "late": 19,
+      "late_pct": 100.0
+    },
+    {
+      "company": "Portfolio Recovery Associates, LLC",
+      "known": 147,
+      "late": 12,
+      "late_pct": 8.16326530612245
+    },
+    {
+      "company": "FinCo Services Inc DBA Current",
+      "known": 116,
+      "late": 12,
+      "late_pct": 10.344827586206897
+    },
+    {
+      "company": "Imprint Payments, Inc.",
+      "known": 27,
+      "late": 10,
+      "late_pct": 37.03703703703704
+    },
+    {
+      "company": "TomoCredit Inc.",
+      "known": 48,
+      "late": 8,
+      "late_pct": 16.666666666666668
+    }
+  ],
+  "sensitivity": [
+    {
+      "floor": 100,
+      "companies": 47,
+      "known": 86669,
+      "late": 203,
+      "leader": {
+        "company": "Klarna AB",
+        "known": 168,
+        "late": 25,
+        "late_pct": 14.880952380952381
+      }
+    },
+    {
+      "floor": 250,
+      "companies": 31,
+      "known": 84228,
+      "late": 153,
+      "leader": {
+        "company": "Block, Inc.",
+        "known": 530,
+        "late": 42,
+        "late_pct": 7.9245283018867925
+      }
+    },
+    {
+      "floor": 500,
+      "companies": 21,
+      "known": 81008,
+      "late": 148,
+      "leader": {
+        "company": "Block, Inc.",
+        "known": 530,
+        "late": 42,
+        "late_pct": 7.9245283018867925
+      }
+    }
+  ]
+}

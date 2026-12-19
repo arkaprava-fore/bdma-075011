@@ -1,0 +1,2227 @@
+{
+  "input": "cfpb_2025_credit_card.csv.gz",
+  "sha256": "fed83e716469de107bf7a9267cc43d5cf0cd1d6a4bf386e06b54d376b256e817",
+  "checks": {
+    "input_rows": 89978,
+    "other_product": 0,
+    "out_of_period": 0,
+    "invalid_received_date": 0,
+    "candidate_rows": 89978,
+    "malformed_id": 0,
+    "duplicate_id": 0,
+    "trimmed_rows": 0,
+    "missing_issue": 0,
+    "missing_company": 0,
+    "missing_timely_status": 0,
+    "invalid_timely_status": 0,
+    "unknown_subproduct": 0,
+    "invalid_sent_date": 0,
+    "sent_before_received_day": 0,
+    "cleaned_rows": 89978
+  },
+  "issue_counts": [
+    {
+      "issue": "Other features, terms, or problems",
+      "complaints": 8416
+    },
+    {
+      "issue": "Problem with a purchase shown on your statement",
+      "complaints": 19810
+    },
+    {
+      "issue": "Trouble using your card",
+      "complaints": 3020
+    },
+    {
+      "issue": "Getting a credit card",
+      "complaints": 10805
+    },
+    {
+      "issue": "Closing your account",
+      "complaints": 6224
+    },
+    {
+      "issue": "Advertising and marketing, including promotional offers",
+      "complaints": 3105
+    },
+    {
+      "issue": "Problem with a company's investigation into an existing problem",
+      "complaints": 10126
+    },
+    {
+      "issue": "Incorrect information on your report",
+      "complaints": 13735
+    },
+    {
+      "issue": "Fees or interest",
+      "complaints": 7836
+    },
+    {
+      "issue": "Problem when making payments",
+      "complaints": 4596
+    },
+    {
+      "issue": "Improper use of your report",
+      "complaints": 744
+    },
+    {
+      "issue": "Struggling to pay your bill",
+      "complaints": 1233
+    },
+    {
+      "issue": "Problem with fraud alerts or security freezes",
+      "complaints": 92
+    },
+    {
+      "issue": "Credit monitoring or identity theft protection services",
+      "complaints": 187
+    },
+    {
+      "issue": "Unable to get your credit report or credit score",
+      "complaints": 49
+    }
+  ],
+  "response_counts": {
+    "on_time": 89633,
+    "late": 345,
+    "unknown": 0
+  },
+  "company_counts": {
+    "AMERICAN EXPRESS COMPANY": {
+      "known": 4714,
+      "late": 51
+    },
+    "CAPITAL ONE FINANCIAL CORPORATION": {
+      "known": 9923,
+      "late": 1
+    },
+    "DISCOVER BANK": {
+      "known": 2830,
+      "late": 0
+    },
+    "U.S. BANCORP": {
+      "known": 1423,
+      "late": 0
+    },
+    "NAVY FEDERAL CREDIT UNION": {
+      "known": 1288,
+      "late": 0
+    },
+    "Experian Information Solutions Inc.": {
+      "known": 6247,
+      "late": 0
+    },
+    "CITIBANK, N.A.": {
+      "known": 8620,
+      "late": 0
+    },
+    "TRANSUNION INTERMEDIATE HOLDINGS, INC.": {
+      "known": 6600,
+      "late": 0
+    },
+    "EQUIFAX, INC.": {
+      "known": 8358,
+      "late": 0
+    },
+    "SYNCHRONY FINANCIAL": {
+      "known": 6570,
+      "late": 29
+    },
+    "Colony Brands, Inc.": {
+      "known": 61,
+      "late": 0
+    },
+    "TRUIST FINANCIAL CORPORATION": {
+      "known": 286,
+      "late": 0
+    },
+    "JPMORGAN CHASE & CO.": {
+      "known": 5951,
+      "late": 0
+    },
+    "WELLS FARGO & COMPANY": {
+      "known": 2719,
+      "late": 0
+    },
+    "Winklevoss Exchange LLC": {
+      "known": 80,
+      "late": 2
+    },
+    "Credit Corp Solutions Inc.": {
+      "known": 7,
+      "late": 0
+    },
+    "BARCLAYS BANK DELAWARE": {
+      "known": 2248,
+      "late": 0
+    },
+    "CLGF Holdco 1, LLC": {
+      "known": 1006,
+      "late": 5
+    },
+    "Chime Financial Inc": {
+      "known": 678,
+      "late": 0
+    },
+    "Bread Financial Holdings, Inc.": {
+      "known": 3006,
+      "late": 0
+    },
+    "ENCORE CAPITAL GROUP INC.": {
+      "known": 229,
+      "late": 0
+    },
+    "CITIZENS FINANCIAL GROUP, INC.": {
+      "known": 132,
+      "late": 0
+    },
+    "BANK OF AMERICA, NATIONAL ASSOCIATION": {
+      "known": 4142,
+      "late": 20
+    },
+    "GOLDMAN SACHS BANK USA": {
+      "known": 2357,
+      "late": 0
+    },
+    "BMO BANK NATIONAL ASSOCIATION": {
+      "known": 181,
+      "late": 0
+    },
+    "PENTAGON FEDERAL CREDIT UNION": {
+      "known": 115,
+      "late": 0
+    },
+    "Synovus Bank": {
+      "known": 303,
+      "late": 0
+    },
+    "Avant Holding Company, Inc.": {
+      "known": 339,
+      "late": 2
+    },
+    "Block, Inc.": {
+      "known": 530,
+      "late": 42
+    },
+    "UPGRADE, INC.": {
+      "known": 98,
+      "late": 0
+    },
+    "Prosper Marketplace, Inc.": {
+      "known": 104,
+      "late": 0
+    },
+    "Greenlight Financial Technology, Inc": {
+      "known": 3,
+      "late": 0
+    },
+    "TD BANK US HOLDING COMPANY": {
+      "known": 1191,
+      "late": 0
+    },
+    "Kovo": {
+      "known": 15,
+      "late": 0
+    },
+    "SOFI TECHNOLOGIES, INC.": {
+      "known": 139,
+      "late": 0
+    },
+    "Marlette Funding, LLC": {
+      "known": 49,
+      "late": 0
+    },
+    "ACIMA CREDIT, LLC": {
+      "known": 40,
+      "late": 0
+    },
+    "Portfolio Recovery Associates, LLC": {
+      "known": 147,
+      "late": 12
+    },
+    "HEARTLAND PAYMENT SYSTEMS INC": {
+      "known": 31,
+      "late": 1
+    },
+    "UNITED SERVICES AUTOMOBILE ASSOCIATION": {
+      "known": 386,
+      "late": 0
+    },
+    "Affirm Holdings, Inc": {
+      "known": 307,
+      "late": 0
+    },
+    "FIRST NATIONAL BANK OF OMAHA": {
+      "known": 277,
+      "late": 1
+    },
+    "ALLY FINANCIAL INC.": {
+      "known": 163,
+      "late": 0
+    },
+    "Atlanticus Services Corporation": {
+      "known": 607,
+      "late": 0
+    },
+    "BOEING EMPLOYEES' CREDIT UNION": {
+      "known": 23,
+      "late": 0
+    },
+    "Foris DAX, Inc.": {
+      "known": 9,
+      "late": 0
+    },
+    "ROBINHOOD MARKETS INC.": {
+      "known": 149,
+      "late": 1
+    },
+    "PNC Bank N.A.": {
+      "known": 207,
+      "late": 0
+    },
+    "OneMain Finance Corporation": {
+      "known": 168,
+      "late": 0
+    },
+    "Revolut Technologies Inc.": {
+      "known": 6,
+      "late": 0
+    },
+    "CarMax, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Comerica": {
+      "known": 49,
+      "late": 0
+    },
+    "Paypal Holdings, Inc": {
+      "known": 375,
+      "late": 0
+    },
+    "FIRST PORTFOLIO SERVICING INC": {
+      "known": 174,
+      "late": 0
+    },
+    "Coinbase, Inc.": {
+      "known": 12,
+      "late": 0
+    },
+    "Self Financial Inc.": {
+      "known": 310,
+      "late": 2
+    },
+    "Continental Finance Company, LLC": {
+      "known": 368,
+      "late": 0
+    },
+    "HYUNDAI CAPITAL AMERICA": {
+      "known": 9,
+      "late": 0
+    },
+    "Bright Capital Inc": {
+      "known": 2,
+      "late": 0
+    },
+    "TomoCredit Inc.": {
+      "known": 48,
+      "late": 8
+    },
+    "CL Holdings LLC": {
+      "known": 95,
+      "late": 0
+    },
+    "Resurgent Capital Services L.P.": {
+      "known": 269,
+      "late": 0
+    },
+    "Nav Technologies, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "FIRST TECHNOLOGY FEDERAL CREDIT UNION": {
+      "known": 19,
+      "late": 0
+    },
+    "Mercury Financial Intermediate LLC": {
+      "known": 45,
+      "late": 0
+    },
+    "HSBC NORTH AMERICA HOLDINGS INC.": {
+      "known": 75,
+      "late": 0
+    },
+    "Consumer Adjustment Company Incorporated": {
+      "known": 4,
+      "late": 0
+    },
+    "RANDOLPH-BROOKS FEDERAL CREDIT UNION": {
+      "known": 14,
+      "late": 0
+    },
+    "Kikoff Inc.": {
+      "known": 119,
+      "late": 0
+    },
+    "Bilt Technologies, Inc.": {
+      "known": 35,
+      "late": 6
+    },
+    "Firstsource Business Process Services, LLC": {
+      "known": 6,
+      "late": 0
+    },
+    "Newport Intermediate Inc.": {
+      "known": 8,
+      "late": 0
+    },
+    "FIFTH THIRD FINANCIAL CORPORATION": {
+      "known": 130,
+      "late": 0
+    },
+    "GCFS, INC.": {
+      "known": 2,
+      "late": 0
+    },
+    "TOYOTA MOTOR CREDIT CORPORATION": {
+      "known": 15,
+      "late": 0
+    },
+    "Blackhawk Network Holdings Inc.": {
+      "known": 11,
+      "late": 0
+    },
+    "Solar Mosaic LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "CREDIT ACCEPTANCE CORPORATION": {
+      "known": 17,
+      "late": 0
+    },
+    "OPORTUN FINANCIAL CORPORATION": {
+      "known": 10,
+      "late": 0
+    },
+    "Servicing Solutions, LLC": {
+      "known": 19,
+      "late": 0
+    },
+    "SANTANDER HOLDINGS USA, INC.": {
+      "known": 86,
+      "late": 0
+    },
+    "Client Services, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "RC Willey": {
+      "known": 3,
+      "late": 1
+    },
+    "Security Credit Services, LLC": {
+      "known": 7,
+      "late": 0
+    },
+    "REGIONS FINANCIAL CORPORATION": {
+      "known": 53,
+      "late": 0
+    },
+    "Maximus Federal Services, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "KEYCORP": {
+      "known": 62,
+      "late": 0
+    },
+    "Incomm Holdings Inc.": {
+      "known": 23,
+      "late": 7
+    },
+    "EVERBANK, NATIONAL ASSOCIATION": {
+      "known": 1,
+      "late": 0
+    },
+    "National Credit Systems,Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "Google Compare Credit Cards Inc.": {
+      "known": 44,
+      "late": 0
+    },
+    "Sparrow Financial, Inc.": {
+      "known": 56,
+      "late": 0
+    },
+    "TrueAccord Corp.": {
+      "known": 8,
+      "late": 1
+    },
+    "Netspend Corporation": {
+      "known": 34,
+      "late": 0
+    },
+    "FinCo Services Inc DBA Current": {
+      "known": 116,
+      "late": 12
+    },
+    "Upstart Holdings, Inc.": {
+      "known": 19,
+      "late": 0
+    },
+    "OLIPHANT FINANCIAL, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "UMB FINANCIAL CORPORATION": {
+      "known": 20,
+      "late": 1
+    },
+    "DOLLAR MUTUAL BANCORP": {
+      "known": 6,
+      "late": 0
+    },
+    "SLM CORPORATION": {
+      "known": 7,
+      "late": 0
+    },
+    "Shellpoint Partners, LLC": {
+      "known": 7,
+      "late": 0
+    },
+    "Concord Servicing Corporation": {
+      "known": 6,
+      "late": 0
+    },
+    "General Motors Financial Company, Inc.": {
+      "known": 16,
+      "late": 0
+    },
+    "W&A Intermediate Co., LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "FISERV FINXACT CORE": {
+      "known": 35,
+      "late": 0
+    },
+    "BANCO POPULAR DE PUERTO RICO": {
+      "known": 16,
+      "late": 0
+    },
+    "PREFERRED CREDIT INC": {
+      "known": 8,
+      "late": 0
+    },
+    "Conduent Incorporated": {
+      "known": 14,
+      "late": 2
+    },
+    "Greenback Recovery Group, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "TOLEDO FINANCE CORPORATION": {
+      "known": 1,
+      "late": 0
+    },
+    "SCHOOLSFIRST FEDERAL CREDIT UNION": {
+      "known": 10,
+      "late": 0
+    },
+    "M&T BANK CORPORATION": {
+      "known": 38,
+      "late": 0
+    },
+    "Paramount Capital Group, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "I.C. System, Inc.": {
+      "known": 8,
+      "late": 0
+    },
+    "Army and Air Force Exchange Service": {
+      "known": 91,
+      "late": 0
+    },
+    "HUNTINGTON NATIONAL BANK, THE": {
+      "known": 47,
+      "late": 0
+    },
+    "WLCC": {
+      "known": 1,
+      "late": 0
+    },
+    "Skrill USA, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Accessity": {
+      "known": 1,
+      "late": 1
+    },
+    "ARVEST BANK GROUP, INC.": {
+      "known": 11,
+      "late": 0
+    },
+    "CORELOGIC INC": {
+      "known": 3,
+      "late": 0
+    },
+    "Yamaha Motor Finance Corporation USA": {
+      "known": 8,
+      "late": 0
+    },
+    "MoneyLion Inc.": {
+      "known": 6,
+      "late": 0
+    },
+    "Exto Inc.": {
+      "known": 55,
+      "late": 0
+    },
+    "Velocity Portfolio Group": {
+      "known": 9,
+      "late": 0
+    },
+    "Glasser and Glasser, PLC": {
+      "known": 4,
+      "late": 0
+    },
+    "Lyons, Doughty & Veldhuis, PC": {
+      "known": 1,
+      "late": 0
+    },
+    "Prog Holdings, Inc.": {
+      "known": 11,
+      "late": 4
+    },
+    "WEBSTER BANK, NATIONAL ASSOCIATION": {
+      "known": 2,
+      "late": 0
+    },
+    "OLD NATIONAL BANCORP": {
+      "known": 1,
+      "late": 0
+    },
+    "DLG LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "Klarna AB": {
+      "known": 168,
+      "late": 25
+    },
+    "COMMERCE BANK": {
+      "known": 32,
+      "late": 1
+    },
+    "AES/PHEAA": {
+      "known": 2,
+      "late": 0
+    },
+    "Spring Oaks Capital, LLC": {
+      "known": 20,
+      "late": 0
+    },
+    "ZIONS BANCORPORATION": {
+      "known": 2,
+      "late": 0
+    },
+    "Aqua Finance, Inc.": {
+      "known": 8,
+      "late": 0
+    },
+    "ALLIANT CREDIT UNION": {
+      "known": 45,
+      "late": 0
+    },
+    "SOFTGATE SYSTEMS, INC.": {
+      "known": 2,
+      "late": 2
+    },
+    "GREENSKY OPERATIONS, LLC": {
+      "known": 12,
+      "late": 0
+    },
+    "GLOBAL CLIENT SOLUTIONS, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "HW Holding, Inc": {
+      "known": 2,
+      "late": 0
+    },
+    "Possible Financial Inc": {
+      "known": 5,
+      "late": 0
+    },
+    "Sunbit, Inc.": {
+      "known": 63,
+      "late": 1
+    },
+    "LEXISNEXIS": {
+      "known": 8,
+      "late": 0
+    },
+    "Mercedes Benz Financial Services": {
+      "known": 8,
+      "late": 0
+    },
+    "Meta Payments Inc.": {
+      "known": 17,
+      "late": 0
+    },
+    "Total Card, Inc.": {
+      "known": 11,
+      "late": 0
+    },
+    "GOLDEN 1 CREDIT UNION, THE": {
+      "known": 17,
+      "late": 0
+    },
+    "VYSTAR CREDIT UNION": {
+      "known": 20,
+      "late": 0
+    },
+    "ADIR INTERNATIONAL LLC": {
+      "known": 15,
+      "late": 0
+    },
+    "FIRST CITIZENS BANCSHARES, INC.": {
+      "known": 5,
+      "late": 0
+    },
+    "Homestead Designation Services": {
+      "known": 1,
+      "late": 1
+    },
+    "Hayt Hayt & Landau, P.L. (FL)": {
+      "known": 1,
+      "late": 0
+    },
+    "Ava Finance, Inc": {
+      "known": 34,
+      "late": 1
+    },
+    "BYS, LLC. d/b/a Boost Your Score": {
+      "known": 4,
+      "late": 0
+    },
+    "Dave Operating, LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "FourLeaf Federal Credit Union": {
+      "known": 8,
+      "late": 0
+    },
+    "STATE EMPLOYEES’ CREDIT UNION": {
+      "known": 28,
+      "late": 2
+    },
+    "HANCOCK WHITNEY BANK": {
+      "known": 3,
+      "late": 0
+    },
+    "Get Financed LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "OPTUM BANK, INC.": {
+      "known": 6,
+      "late": 0
+    },
+    "Credit Karma, LLC": {
+      "known": 32,
+      "late": 1
+    },
+    "National Enterprise Systems, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "Alliance One, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "FIRSTBANK PUERTO RICO": {
+      "known": 4,
+      "late": 0
+    },
+    "CHARLES SCHWAB CORPORATION, THE": {
+      "known": 6,
+      "late": 0
+    },
+    "SOUTHSTATE BANK CORPORATION": {
+      "known": 1,
+      "late": 0
+    },
+    "Credit Control, LLC": {
+      "known": 10,
+      "late": 0
+    },
+    "First Technology Federal Credit Union": {
+      "known": 21,
+      "late": 0
+    },
+    "The Aligned Company DBA Extra": {
+      "known": 7,
+      "late": 0
+    },
+    "ShoulderTap Technologies, Inc. d/b/a Fizz": {
+      "known": 9,
+      "late": 0
+    },
+    "SUNCOAST CREDIT UNION": {
+      "known": 26,
+      "late": 0
+    },
+    "Zip Co US Inc.": {
+      "known": 28,
+      "late": 2
+    },
+    "BILL.COM, LLC": {
+      "known": 11,
+      "late": 0
+    },
+    "CCS Financial Services, Inc.": {
+      "known": 9,
+      "late": 4
+    },
+    "NORTHWEST BANCSHARES INC": {
+      "known": 2,
+      "late": 0
+    },
+    "LOBEL FINANCIAL CORPORATION": {
+      "known": 1,
+      "late": 0
+    },
+    "SUNRISE CREDIT SERVICES, INC": {
+      "known": 8,
+      "late": 0
+    },
+    "Perpay, Inc.": {
+      "known": 16,
+      "late": 0
+    },
+    "Blitt and Gaines, P.C.": {
+      "known": 4,
+      "late": 0
+    },
+    "EdFinancial Services": {
+      "known": 5,
+      "late": 0
+    },
+    "Central Portfolio Control Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Sezzle Inc.": {
+      "known": 41,
+      "late": 0
+    },
+    "Bridgecrest Acceptance Corporation": {
+      "known": 10,
+      "late": 0
+    },
+    "Jana Ferrell & Associates LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "NEW YORK COMMUNITY BANCORP INC": {
+      "known": 8,
+      "late": 0
+    },
+    "DigniFi": {
+      "known": 10,
+      "late": 0
+    },
+    "ProCollect, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "MIDFIRST BANK": {
+      "known": 7,
+      "late": 0
+    },
+    "CBC Companies, Inc.": {
+      "known": 4,
+      "late": 0
+    },
+    "Kubota North America Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "Kriya Capital, LLC": {
+      "known": 8,
+      "late": 0
+    },
+    "The Phoenix Recovery Group": {
+      "known": 1,
+      "late": 0
+    },
+    "Duvera Billing Services, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Americas Car-Mart, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "American First Finance, Inc.": {
+      "known": 8,
+      "late": 0
+    },
+    "BANK OF NEW YORK MELLON CORPORATION, THE": {
+      "known": 6,
+      "late": 0
+    },
+    "Westlake Services, LLC": {
+      "known": 9,
+      "late": 0
+    },
+    "Fidelity National Information Services, Inc. (FNIS)": {
+      "known": 10,
+      "late": 0
+    },
+    "Westcreek Financial": {
+      "known": 8,
+      "late": 2
+    },
+    "Tilt Finance, Inc.": {
+      "known": 5,
+      "late": 0
+    },
+    "Stevens Business Service, Inc.": {
+      "known": 1,
+      "late": 1
+    },
+    "John C. Heath, Attorney at Law, PLLC": {
+      "known": 9,
+      "late": 1
+    },
+    "Rowland Avenue Management, Inc. A/KA Columbia Debt Recovery, LLC d/b/a Genesis": {
+      "known": 7,
+      "late": 0
+    },
+    "TransferWise Ltd": {
+      "known": 3,
+      "late": 0
+    },
+    "SIMMONS FIRST NATIONAL CORPORATION": {
+      "known": 4,
+      "late": 0
+    },
+    "MOUNTAIN AMERICA FEDERAL CREDIT UNION": {
+      "known": 17,
+      "late": 0
+    },
+    "Opportunity Financial, LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "FIRST INTERSTATE BANCSYSTEM, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Jim Bottin Enterprises, Inc": {
+      "known": 2,
+      "late": 0
+    },
+    "Skopos Financial, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Absolute Resolutions Corp.": {
+      "known": 9,
+      "late": 0
+    },
+    "EGL US, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Grow Credit Inc": {
+      "known": 7,
+      "late": 0
+    },
+    "Professional Datasolutions, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "National Credit Adjusters, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Lockhart, Morris & Montgomery Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Tesla, Inc.": {
+      "known": 4,
+      "late": 1
+    },
+    "CITY NATIONAL BANK": {
+      "known": 7,
+      "late": 0
+    },
+    "Fidem Baltimore Holdings LLC": {
+      "known": 10,
+      "late": 0
+    },
+    "UNITED CREDIT CORP. OF SOUTHAVEN": {
+      "known": 2,
+      "late": 0
+    },
+    "ENOVA INTERNATIONAL, INC.": {
+      "known": 19,
+      "late": 0
+    },
+    "Mercury Technologies, Inc.": {
+      "known": 4,
+      "late": 0
+    },
+    "Global Lending Services LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Early Warning Services, LLC": {
+      "known": 4,
+      "late": 0
+    },
+    "Fig Tech Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "CADENCE BANK": {
+      "known": 7,
+      "late": 0
+    },
+    "Capital Accounts, LLC": {
+      "known": 19,
+      "late": 19
+    },
+    "Round Up Ventures, L.P.": {
+      "known": 1,
+      "late": 0
+    },
+    "AAS Debt Recovery, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "ZWICKER & ASSOCIATES": {
+      "known": 4,
+      "late": 0
+    },
+    "Capital Core Advisors LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Home Loan Center, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "CARD Corporation": {
+      "known": 2,
+      "late": 0
+    },
+    "Array US, Inc": {
+      "known": 1,
+      "late": 0
+    },
+    "TekCollect Inc.": {
+      "known": 4,
+      "late": 0
+    },
+    "Cascade CISS Holdings, LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "Schukei Chevrolet Volkswagen": {
+      "known": 1,
+      "late": 1
+    },
+    "Kohn Law Firm S.C.": {
+      "known": 1,
+      "late": 0
+    },
+    "First Help Financial, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Payfare International Inc.": {
+      "known": 2,
+      "late": 1
+    },
+    "Credit Bureau Services Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "AR Resources, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Eastern Account Systems of Connecticut, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Paramount GR Holdings, LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "The CBE Group, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "CCM Finance LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Southwest Recovery Services, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Deinde Online Services, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "MARINER FINANCE, LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "AD Capital LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "ADP Inc.": {
+      "known": 6,
+      "late": 0
+    },
+    "CAVALRY INVESTMENTS, LLC": {
+      "known": 19,
+      "late": 0
+    },
+    "TriVerity, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "FC HoldCo LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "Thaxton Investment Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "Source Receivables Management LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "College Ave Student Loan Servicing, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "NCD Financial, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "LCI Acquisition Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "CHERRY TECHNOLOGIES INC.": {
+      "known": 11,
+      "late": 2
+    },
+    "United Shore Financial Services, LLC": {
+      "known": 4,
+      "late": 0
+    },
+    "M1 Holdings Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "FIRST HAWAIIAN, INC.": {
+      "known": 8,
+      "late": 0
+    },
+    "Patenaude & Felix A Professional Corporation": {
+      "known": 3,
+      "late": 1
+    },
+    "TRANSWORLD SYSTEMS INC": {
+      "known": 16,
+      "late": 0
+    },
+    "Zendable, Inc.": {
+      "known": 6,
+      "late": 0
+    },
+    "Branch Messenger, Inc.": {
+      "known": 6,
+      "late": 0
+    },
+    "Novo Platform Inc.": {
+      "known": 3,
+      "late": 1
+    },
+    "Mercari, Inc.": {
+      "known": 4,
+      "late": 0
+    },
+    "Aldridge PIte Haan, LLP": {
+      "known": 1,
+      "late": 0
+    },
+    "1st Franklin Financial Corporation": {
+      "known": 2,
+      "late": 0
+    },
+    "FIRST HORIZON BANK": {
+      "known": 8,
+      "late": 0
+    },
+    "McKenzie Management LLC": {
+      "known": 3,
+      "late": 3
+    },
+    "FIRSTBANK": {
+      "known": 2,
+      "late": 0
+    },
+    "MERCANTILE ADJUSTMENT BUREAU, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Capital Management Services, LP": {
+      "known": 5,
+      "late": 0
+    },
+    "Data and Contact Management Solutions, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "WAFD BANK": {
+      "known": 1,
+      "late": 0
+    },
+    "Halsted Financial Services, LLC.": {
+      "known": 12,
+      "late": 0
+    },
+    "Future Judgement Solutions": {
+      "known": 1,
+      "late": 1
+    },
+    "Bounce AI, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "LendingPoint Holdings LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Flexible Finance, Inc.": {
+      "known": 4,
+      "late": 0
+    },
+    "Exeter Finance, LLC.": {
+      "known": 5,
+      "late": 0
+    },
+    "Fuel Capital Group": {
+      "known": 1,
+      "late": 0
+    },
+    "Regional Management Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "Figliola & Romano, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Bridge IT, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "Credit Glory LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Reese Law Group": {
+      "known": 1,
+      "late": 0
+    },
+    "NEU Money, Inc.": {
+      "known": 4,
+      "late": 0
+    },
+    "CRED Technologies dba cred.ai": {
+      "known": 6,
+      "late": 1
+    },
+    "Collection Management Holdings, LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "Southwest Credit Systems, L.P.": {
+      "known": 7,
+      "late": 0
+    },
+    "AMERICA FIRST FEDERAL CREDIT UNION": {
+      "known": 11,
+      "late": 0
+    },
+    "SMITH, ROUCHON & ASSOCIATES, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "United Collection Bureau, Inc.": {
+      "known": 4,
+      "late": 0
+    },
+    "RGS Financial, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Lendmark Financial Services": {
+      "known": 4,
+      "late": 0
+    },
+    "BMW Financial Services NA, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "FORD MOTOR CREDIT CO.": {
+      "known": 5,
+      "late": 0
+    },
+    "Nations Direct Mortgage, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "LAKE MICHIGAN CREDIT UNION": {
+      "known": 2,
+      "late": 0
+    },
+    "NerdWallet, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "Lendbuzz Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Radius Global Solutions LLC": {
+      "known": 13,
+      "late": 0
+    },
+    "Williams & Fudge, Inc": {
+      "known": 1,
+      "late": 0
+    },
+    "AutoCred, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "FirstPoint Collection Resources": {
+      "known": 4,
+      "late": 0
+    },
+    "Posh RE Mortgage corporation": {
+      "known": 1,
+      "late": 1
+    },
+    "Shepherd Outsourcing, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Monterey Financial Services LLC": {
+      "known": 6,
+      "late": 0
+    },
+    "Rosebud Economic Development Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "ALMA Financial Assistance Corp.": {
+      "known": 2,
+      "late": 2
+    },
+    "World Omni Financial Corp.": {
+      "known": 2,
+      "late": 0
+    },
+    "Penn Credit Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "Northstar Location Services, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Remitly, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Everi Payments Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "GVA Holdings, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "MRS BPO, LLC": {
+      "known": 4,
+      "late": 0
+    },
+    "CNG HOLDINGS INC": {
+      "known": 2,
+      "late": 0
+    },
+    "Lloyd & McDaniel, PLC": {
+      "known": 3,
+      "late": 0
+    },
+    "Financial Business and Consumer Solutions.": {
+      "known": 1,
+      "late": 1
+    },
+    "Kimball, Tirey & St. John LLP": {
+      "known": 1,
+      "late": 0
+    },
+    "FlexShopper, Inc": {
+      "known": 2,
+      "late": 0
+    },
+    "Associated Credit Services, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Texan Credit Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "United PanAm Financial Corp.": {
+      "known": 1,
+      "late": 0
+    },
+    "SECURITY FINANCE CORP": {
+      "known": 2,
+      "late": 0
+    },
+    "NCB Management Services Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Kingston Data & Credit International Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "ASSOCIATED BANC-CORP": {
+      "known": 1,
+      "late": 0
+    },
+    "CURO Intermediate Holdings": {
+      "known": 1,
+      "late": 0
+    },
+    "SHAZAM, INC./IOWA TRANSFER SYSTEM, INC. (ITS)": {
+      "known": 1,
+      "late": 0
+    },
+    "Amsher Collection Services, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Delta Management Associates, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "FREEDOM FINANCIAL NETWORK": {
+      "known": 1,
+      "late": 0
+    },
+    "CAINE & WEINER COMPANY, INC.": {
+      "known": 4,
+      "late": 1
+    },
+    "All State Credit Bureau, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "UBS BANK USA": {
+      "known": 3,
+      "late": 0
+    },
+    "CUSTOMERS BANCORP, INC": {
+      "known": 1,
+      "late": 0
+    },
+    "B9, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "LPI, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Applied Data Finance, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "RAS LaVrar, LLC": {
+      "known": 4,
+      "late": 0
+    },
+    "Oliphant United, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Apple Financing LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Gatestone & Co. International Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "CVB FINANCIAL CORP.": {
+      "known": 1,
+      "late": 0
+    },
+    "BEACON FINANCIAL CORPORATION": {
+      "known": 1,
+      "late": 0
+    },
+    "Nations Info Corp": {
+      "known": 1,
+      "late": 0
+    },
+    "FMA Alliance, Ltd.": {
+      "known": 1,
+      "late": 0
+    },
+    "FIRST UNITED BANK AND TRUST COMPANY": {
+      "known": 1,
+      "late": 0
+    },
+    "Law Office of Michael J. Scott, PC": {
+      "known": 3,
+      "late": 0
+    },
+    "WSFS FINANCIAL CORPORATION": {
+      "known": 4,
+      "late": 0
+    },
+    "State Finance Company": {
+      "known": 1,
+      "late": 1
+    },
+    "Financial Recovery Services, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "WESTERN ALLIANCE BANCORPORATION": {
+      "known": 1,
+      "late": 0
+    },
+    "Credit Sage LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Aldous & Associates, PLLC": {
+      "known": 2,
+      "late": 0
+    },
+    "BANKERS HEALTHCARE GROUP LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "Checkbook Inc": {
+      "known": 1,
+      "late": 0
+    },
+    "Stenger & Stenger, P.C": {
+      "known": 4,
+      "late": 0
+    },
+    "World Acceptance Corporation": {
+      "known": 2,
+      "late": 0
+    },
+    "Waddell Serafino Geary Rechner Jenevein, PC": {
+      "known": 2,
+      "late": 0
+    },
+    "TRUSTMARK CORPORATION": {
+      "known": 2,
+      "late": 0
+    },
+    "PENNYMAC LOAN SERVICES, LLC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Federated Student Loan Services": {
+      "known": 1,
+      "late": 1
+    },
+    "Consumer Shield": {
+      "known": 1,
+      "late": 1
+    },
+    "Nelnet, Inc.": {
+      "known": 5,
+      "late": 0
+    },
+    "Levy & Associates, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "TEXAS CAPITAL BANCSHARES, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "4M Collections, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Palisade Legal Group, PLLC": {
+      "known": 1,
+      "late": 0
+    },
+    "MOHELA": {
+      "known": 5,
+      "late": 3
+    },
+    "FAIR COLLECTIONS & OUTSOURCING, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Diversified Adjustment Service, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Suttell, Hammer & White, P.S": {
+      "known": 1,
+      "late": 0
+    },
+    "CULLEN/FROST BANKERS, INC.": {
+      "known": 3,
+      "late": 0
+    },
+    "The Bureaus, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "First Bancorp North Carolina": {
+      "known": 1,
+      "late": 0
+    },
+    "Scratch Financial, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Unifin Inc.": {
+      "known": 5,
+      "late": 0
+    },
+    "NCP Holdings, L.P.": {
+      "known": 1,
+      "late": 0
+    },
+    "Central Research Inc": {
+      "known": 1,
+      "late": 0
+    },
+    "PROSPERITY BANCSHARES, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Revco Management, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "ARS National Services, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "Horizon West Financial, Inc": {
+      "known": 1,
+      "late": 0
+    },
+    "Monarch Recovery Holdings, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "Credit Fresh Holdings Inc": {
+      "known": 2,
+      "late": 0
+    },
+    "PRONTO FINANCE INC.": {
+      "known": 1,
+      "late": 1
+    },
+    "Consumer Financial Services Solutions, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Zo Financial, Inc.": {
+      "known": 1,
+      "late": 1
+    },
+    "Saint Services LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "ZuntaFi Corp": {
+      "known": 1,
+      "late": 0
+    },
+    "ADS Resolve LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "Rent Recovery Solutions": {
+      "known": 2,
+      "late": 1
+    },
+    "Creditly Corp.": {
+      "known": 1,
+      "late": 0
+    },
+    "SECURITY SERVICE FEDERAL CREDIT UNION": {
+      "known": 4,
+      "late": 0
+    },
+    "SmartCredit LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "CNG FINANCIAL CORPORATION": {
+      "known": 6,
+      "late": 0
+    },
+    "EAST WEST BANK": {
+      "known": 2,
+      "late": 0
+    },
+    "Crown Asset Management, LLC, Duluth, GA Branch": {
+      "known": 4,
+      "late": 0
+    },
+    "Ocwen Financial Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "Alorica Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "VW Credit": {
+      "known": 3,
+      "late": 0
+    },
+    "Universal Account Servicing, LLC": {
+      "known": 4,
+      "late": 2
+    },
+    "UNITED BANKSHARES, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Aargon Agency, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Gurstel Law Firm, P.C.": {
+      "known": 1,
+      "late": 0
+    },
+    "SAN DIEGO COUNTY CREDIT UNION": {
+      "known": 1,
+      "late": 0
+    },
+    "Asset Recovery Solutions, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Leafy Financial, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Adler Wallach & Associates, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "Veros Credit, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Mandarich Law Group, LLP": {
+      "known": 2,
+      "late": 0
+    },
+    "INDEPENDENT BANK CORP.": {
+      "known": 1,
+      "late": 0
+    },
+    "Rausch Sturm LLP": {
+      "known": 3,
+      "late": 0
+    },
+    "Harris & Harris, Ltd.": {
+      "known": 1,
+      "late": 0
+    },
+    "Pollack & Rosen, P.A.": {
+      "known": 1,
+      "late": 0
+    },
+    "LoanCare, LLC": {
+      "known": 7,
+      "late": 0
+    },
+    "MECHANICS BANK": {
+      "known": 1,
+      "late": 0
+    },
+    "Commercial Acceptance Company": {
+      "known": 1,
+      "late": 0
+    },
+    "CCF Intermediate Holdings LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Mobiloans, LLC": {
+      "known": 2,
+      "late": 2
+    },
+    "Open Dealer Exchange, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "SELECT PORTFOLIO SERVICING, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Atlantic Union Bankshares, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Valon Technologies, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Columbia Collection Service, Inc.": {
+      "known": 1,
+      "late": 1
+    },
+    "AMERIFIRST FINANCIAL, INC.": {
+      "known": 1,
+      "late": 1
+    },
+    "Phillips & Cohen Associates, Ltd.": {
+      "known": 2,
+      "late": 0
+    },
+    "GUARANTEED RATE INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Global Tel*Link Corporation": {
+      "known": 2,
+      "late": 0
+    },
+    "Ascend One Corporation": {
+      "known": 1,
+      "late": 1
+    },
+    "Bliksum, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "SEACOAST BANKING CORPORATION OF FLORIDA": {
+      "known": 2,
+      "late": 0
+    },
+    "COLUMBIA BANKING SYSTEM, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Great American Finance Co": {
+      "known": 2,
+      "late": 0
+    },
+    "GREENSTATE CREDIT UNION": {
+      "known": 3,
+      "late": 0
+    },
+    "Healthcare Finance Direct LLC.": {
+      "known": 1,
+      "late": 0
+    },
+    "FIDELITY CAPITAL HOLDINGS, INC": {
+      "known": 1,
+      "late": 1
+    },
+    "Sequium Asset Solutions, LLC": {
+      "known": 3,
+      "late": 0
+    },
+    "Mr. Cooper Group Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "PRIORITY PLUS FINANCIAL LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Rocky Mountain Capital Management": {
+      "known": 2,
+      "late": 2
+    },
+    "Ability Recovery Services, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Ratchford Law Group, P.C.": {
+      "known": 1,
+      "late": 0
+    },
+    "Apple Law Group, Inc.": {
+      "known": 1,
+      "late": 1
+    },
+    "AXOS FINANCIAL, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "NRA Group, LLC": {
+      "known": 2,
+      "late": 0
+    },
+    "Healthcare Collection Specialists, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Premier Account Management": {
+      "known": 1,
+      "late": 1
+    },
+    "PatientFi, Inc.": {
+      "known": 3,
+      "late": 0
+    },
+    "ALCHRO INC.": {
+      "known": 1,
+      "late": 1
+    },
+    "AMERICAN HONDA FINANCE CORP": {
+      "known": 6,
+      "late": 0
+    },
+    "American Recovery Service Incorporated": {
+      "known": 1,
+      "late": 0
+    },
+    "Nationwide TFS, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "Brock & Scott, PLLC": {
+      "known": 1,
+      "late": 0
+    },
+    "CreditNinja Lending, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Mullooly Jeffrey Rooney & Flynn": {
+      "known": 1,
+      "late": 0
+    },
+    "ATG Credit, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Capital Alliance Financial, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Snap Credit, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Debt Recovery Solutions, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Climb Credit Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Metro Collection Service Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Southern Auto Finance Co": {
+      "known": 1,
+      "late": 0
+    },
+    "Imprint Payments, Inc.": {
+      "known": 27,
+      "late": 10
+    },
+    "Malen & Associates, p.c.": {
+      "known": 1,
+      "late": 1
+    },
+    "IDAHO CENTRAL CREDIT UNION": {
+      "known": 3,
+      "late": 0
+    },
+    "Porsche Financial Services, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "STERLING JEWELERS, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "First Credit Services Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Autovest, L.L.C.": {
+      "known": 1,
+      "late": 0
+    },
+    "American Credit Acceptance, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "NISSAN MOTOR ACCEPTANCE COMPANY LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Garrison Investment Group": {
+      "known": 1,
+      "late": 0
+    },
+    "Transform Credit Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Credit Card Receivables Fund Incorporated": {
+      "known": 1,
+      "late": 0
+    },
+    "GLOBAL CREDIT UNION": {
+      "known": 3,
+      "late": 0
+    },
+    "Revenued LLC": {
+      "known": 2,
+      "late": 1
+    },
+    "Meridian Financial Services, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Fold, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Albert Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "Hatfield, Inc.": {
+      "known": 2,
+      "late": 0
+    },
+    "BROKER SOLUTIONS, INC.": {
+      "known": 1,
+      "late": 0
+    },
+    "Reach Financial LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Solomon and Solomon, P.C.": {
+      "known": 1,
+      "late": 1
+    },
+    "GMA Investments, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "Rosenberg & Associates Recovery Services": {
+      "known": 1,
+      "late": 1
+    },
+    "LendingUSA": {
+      "known": 1,
+      "late": 0
+    },
+    "Consolidation Capital": {
+      "known": 1,
+      "late": 1
+    },
+    "Independent Savings Plan Co.": {
+      "known": 1,
+      "late": 0
+    },
+    "Servatus Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "Weltman, Weinberg & Reis Co., L.P.A.": {
+      "known": 1,
+      "late": 0
+    },
+    "NRG STX Properties, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "AUTOMOTIVE CREDIT CORPORATION": {
+      "known": 1,
+      "late": 0
+    },
+    "Forsythe Finance, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Earnest Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "Securus J Holdings, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "PINNACLE FINANCIAL PARTNERS, INC.": {
+      "known": 3,
+      "late": 0
+    },
+    "People Trust": {
+      "known": 1,
+      "late": 0
+    },
+    "APPLE RECOVERY SERVICES CORP": {
+      "known": 1,
+      "late": 1
+    },
+    "Huron Law Group PLLC": {
+      "known": 1,
+      "late": 0
+    },
+    "StellarFinance, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "UNITED COMMUNITY BANK": {
+      "known": 1,
+      "late": 0
+    },
+    "A & O Recovery Solutions, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "Braviant Holdings, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Financial Credit Network Inc": {
+      "known": 1,
+      "late": 0
+    },
+    "TRUEBILL, INC": {
+      "known": 1,
+      "late": 0
+    },
+    "January Technologies, Inc": {
+      "known": 2,
+      "late": 0
+    },
+    "First National Collection Bureau, Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "T.S. Holdings": {
+      "known": 1,
+      "late": 0
+    },
+    "Arcon Credit Solutions LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Zarzaur and Schwartz, PC": {
+      "known": 1,
+      "late": 0
+    },
+    "Freedom Mortgage Company": {
+      "known": 2,
+      "late": 0
+    },
+    "InDebted Corporation": {
+      "known": 1,
+      "late": 0
+    },
+    "River Heights Capital LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Arco Collection Services LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "C/C Financial": {
+      "known": 1,
+      "late": 0
+    },
+    "Oquirrh Mountain Law Group, P.C.": {
+      "known": 1,
+      "late": 0
+    },
+    "Wyre, Inc.": {
+      "known": 1,
+      "late": 1
+    },
+    "Academy Mortgage Corporation": {
+      "known": 1,
+      "late": 1
+    },
+    "Capio Partners, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Fresh Start Funding, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "Auto Acceptance, LLC": {
+      "known": 1,
+      "late": 1
+    },
+    "United Credit and Collections Inc.": {
+      "known": 1,
+      "late": 0
+    },
+    "CARRINGTON MORTGAGE SERVICES, LLC": {
+      "known": 1,
+      "late": 0
+    },
+    "Law Offices of Hayt, Hayt & Landau, LLC": {
+      "known": 1,
+      "late": 0
+    }
+  }
+}
