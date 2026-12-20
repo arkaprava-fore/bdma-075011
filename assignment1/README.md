@@ -1,5 +1,7 @@
 # Dark Batch — BDMA Assignment 1
 
+[MongoDB screenshots](results/screenshots/) show the saved query outputs, reference checks and batch reconciliation.
+
 [Research report](075011_ArkapravaDey_Assignment1_Research_Report.pdf) · [MongoDB queries](scripts/05_queries.js) · [Recorded output](results/query_outputs/05_queries_output.txt) · [Quality logs](results/quality_logs/)
 
 ## Operational findings
