@@ -1,5 +1,28 @@
 # Dark Batch — BDMA Assignment 1
 
+[Research report](075011_ArkapravaDey_Assignment1_Research_Report.pdf) · [MongoDB queries](scripts/05_queries.js) · [Recorded output](results/query_outputs/05_queries_output.txt) · [Quality logs](results/quality_logs/)
+
+## Operational findings
+
+**Payment failures account for most cancellations.** Of 1,052 synthetic orders, 85 were cancelled (8.1%). Grouping the [order records](data/raw/orders.json) by cancellation reason gives 64 payment failures and 21 customer cancellations after payment. Payment failures represent 75.3% of cancellations. Review failed payment attempts before changing the cancellation policy. The data does not establish why those payments failed.
+
+**DS001 is the first store to review for late deliveries.** It met the promised time on 112 of 151 completed deliveries (74.2%), compared with 93 of 112 at DS004 (83.0%). DS001 also had the most late deliveries (39). Compare picking and dispatch times at the two stores before changing staffing. Q6 excludes failed and cancelled orders.
+
+![On-time delivery rates by store](results/04_delivery_sla_by_store.png)
+
+**Expiry exposure is similar across stores.** Q3 identified 2,150 active units due to expire within ten days of the June 30 snapshot. Exposure ranged from 355 to 360 units per store. Apply the same earliest-expiry-first picking check across all six locations. These figures measure stock at risk, not actual waste.
+
+| Evidence | What it checks |
+| --- | --- |
+| [Dairy prices](results/01_active_dairy_prices.png) | Q2 selects and sorts five active dairy products. |
+| [Expiry by store](results/02_expiry_exposure_by_store.png) | Q3 sums units in eligible batches. |
+| [Cancellation reasons](results/03_cancellation_reasons.png) | The two reason counts reconcile to Q4's 85 cancellations. |
+| [Delivery performance](results/04_delivery_sla_by_store.png) | Q6 compares completed deliveries with each delivery's time target. |
+| [Batch B001](results/05_batch_b001_stock_trace.png) | The [movement log](results/query_outputs/06_batch_trace_output.txt) shows 20 received, 2 dispatched and 18 remaining. |
+
+These findings illustrate decisions in a simulated network. AI assistance also supported the figure preparation and interpretation of the recorded outputs.
+
+
 An original MongoDB database for a **fictional** quick-commerce ("q-commerce") operator
 running dark stores in Delhi NCR (Jan–Jun 2026). Covers inventory replenishment, batch
 expiry (FEFO), order fulfilment and dispatch. All data is synthetic.
