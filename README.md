@@ -10,3 +10,10 @@
 ## Reproduce the analyses
 
 The [Dark Batch guide](assignment1/README.md) covers synthetic data generation, schema design, cleaning and stock reconciliation. The [CFPB guide](assignment2/README.md) documents the public data source, MongoDB aggregations, ranking thresholds and independent DuckDB checks. Each guide includes run instructions, limitations and AI disclosures.
+
+
+## Local verification · 20 December 2026
+
+[Verification guide](verification/) · [Dark Batch captures](assignment1/results/screenshots/) · [Dark Batch output](verification/dark-batch.txt) · [CFPB output](verification/cfpb.txt)
+
+Both local runs passed. The stock ledger matched the 18 units remaining in batch B001. MongoDB reconciled all 89,978 complaints against the CFPB source. The guide explains how the output images were produced and how to repeat each check.
