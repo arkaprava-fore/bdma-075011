@@ -1,0 +1,50 @@
+{
+  "input_rows": 89978,
+  "other_product": 0,
+  "out_of_period": 0,
+  "invalid_received_date": 0,
+  "candidate_rows": 89978,
+  "malformed_id": 0,
+  "duplicate_id": 0,
+  "trimmed_rows": 0,
+  "missing_issue": 0,
+  "missing_company": 0,
+  "missing_timely_status": 0,
+  "invalid_timely_status": 0,
+  "unknown_subproduct": 0,
+  "invalid_sent_date": 0,
+  "sent_before_received_day": 0,
+  "cleaned_rows": 89978
+}
+Verified 89978 complaints against the CSV. Results: results/mongodb_results.json
+
+=== MongoDB reconciliation ===
+{
+  version: '9.0.8',
+  database: 'bdma_075011_cfpb_a2',
+  collection: 'complaints',
+  issue_buckets: 15,
+  company_buckets: 534,
+  valid_documents: 89978,
+  mismatches: 0,
+  on_time: 89633,
+  late: 345,
+  unknown: 0
+}
+
+=== BP1: Complaint issues by count ===
+Problem with a purchase shown on your statement | 19810 | 22.02%
+Incorrect information on your report | 13735 | 15.26%
+Getting a credit card | 10805 | 12.01%
+Problem with a company's investigation into an existing problem | 10126 | 11.25%
+Other features, terms, or problems | 8416 | 9.35%
+
+=== BP2: Company response timeliness ===
+Overall: 345 late / 89978 known (0.38%)
+Minimum for rate ranking: 250 known responses
+Block, Inc. | 42 late / 530 known | 7.92%
+AMERICAN EXPRESS COMPANY | 51 late / 4714 known | 1.08%
+Self Financial Inc. | 2 late / 310 known | 0.65%
+Avant Holding Company, Inc. | 2 late / 339 known | 0.59%
+CLGF Holdco 1, LLC | 5 late / 1006 known | 0.50%
+Most late cases overall: AMERICAN EXPRESS COMPANY | 51

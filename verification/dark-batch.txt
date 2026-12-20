@@ -1,0 +1,654 @@
+===== quality_logs/clean_data_quality_log.txt =====
+Running data quality checks against: dark_batch  (APPLY_TREATMENT=false)
+
+[duplicate_ids] before=0  after=0  ΓÇö Keep the earliest-received batch for each (purchase_order_id, po_line_index); delete later duplicate receipts.
+[nulls_in_required_fields] before=0  after=0  ΓÇö Reject/quarantine records with null required fields; do not promote into the clean collection.
+[type_mismatches] before=0  after=0  ΓÇö Cast numeric-looking strings to int; if not castable, quarantine the record.
+[inconsistent_categories] before=0  after=0  ΓÇö Quarantine products whose category is outside the allowed catalog enum (needs manual categorisation).
+[invalid_ranges_and_dates] before=0  after=0  ΓÇö Quarantine batches with expiry_at <= received_at or negative unit counts (corrupt receipt record).
+[broken_references] before=0  after=0  ΓÇö Quarantine orders whose customer_id does not resolve to an existing customer document.
+[mismatched_store_sku_allocations] before=0  after=0  ΓÇö Flag affected orders for manual reconciliation; do not trust their allocations for stock reporting.
+[expired_allocations] before=0  after=0  ΓÇö Flag affected orders: an order should never be allocated from a batch that had already expired at order time.
+[negative_available_stock] before=0  after=0  ΓÇö Clamp reserved_units to current_units and flag for inventory audit (reservation ledger is inconsistent).
+[unreconciled_stock_totals] before=0  after=0  ΓÇö Recompute current_units from the movement ledger (ledger is the source of truth) and correct the stored value.
+[unreconciled_payment_totals] before=0  after=0  ΓÇö Cap cumulative processed refunds at the captured amount, preserving earlier refunds first and flagging adjustments.
+
+=== Data quality check summary ===
+[
+  {
+    rule: 'duplicate_ids',
+    before_count: 0,
+    treatment: 'Keep the earliest-received batch for each (purchase_order_id, po_line_index); delete later duplicate receipts.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'nulls_in_required_fields',
+    before_count: 0,
+    treatment: 'Reject/quarantine records with null required fields; do not promote into the clean collection.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'type_mismatches',
+    before_count: 0,
+    treatment: 'Cast numeric-looking strings to int; if not castable, quarantine the record.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'inconsistent_categories',
+    before_count: 0,
+    treatment: 'Quarantine products whose category is outside the allowed catalog enum (needs manual categorisation).',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'invalid_ranges_and_dates',
+    before_count: 0,
+    treatment: 'Quarantine batches with expiry_at <= received_at or negative unit counts (corrupt receipt record).',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'broken_references',
+    before_count: 0,
+    treatment: 'Quarantine orders whose customer_id does not resolve to an existing customer document.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'mismatched_store_sku_allocations',
+    before_count: 0,
+    treatment: 'Flag affected orders for manual reconciliation; do not trust their allocations for stock reporting.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'expired_allocations',
+    before_count: 0,
+    treatment: 'Flag affected orders: an order should never be allocated from a batch that had already expired at order time.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'negative_available_stock',
+    before_count: 0,
+    treatment: 'Clamp reserved_units to current_units and flag for inventory audit (reservation ledger is inconsistent).',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'unreconciled_stock_totals',
+    before_count: 0,
+    treatment: 'Recompute current_units from the movement ledger (ledger is the source of truth) and correct the stored value.',
+    after_count: 0,
+    examples: []
+  },
+  {
+    rule: 'unreconciled_payment_totals',
+    before_count: 0,
+    treatment: 'Cap cumulative processed refunds at the captured amount, preserving earlier refunds first and flagging adjustments.',
+    after_count: 0,
+    examples: []
+  }
+]
+
+Total issues found: 0  |  Unhandled findings: 0
+Orders still requiring manual review: 0
+
+
+===== quality_logs/clean_reference_integrity.txt =====
+Reference integrity audit for dark_batch
+orders.customer_id -> customers: checked=1052, invalid=0
+inventory_movements.batch_id -> inventory_batches: checked=6174, invalid=0
+payments.order_id -> orders: checked=903, invalid=0
+deliveries.order_id -> orders: checked=885, invalid=0
+returns_refunds.order_id -> orders: checked=61, invalid=0
+returns_refunds.payment_id -> payments: checked=61, invalid=0
+returns_refunds.restock_batch_id -> inventory_batches: checked=18, invalid=0
+PASS: all audited references resolve.
+
+
+===== quality_logs/test_fixture_data_quality_log_after_treatment.txt =====
+Running data quality checks against: dark_batch_test_fixture  (APPLY_TREATMENT=true)
+
+[duplicate_ids] before=1  after=0  ΓÇö Keep the earliest-received batch for each (purchase_order_id, po_line_index); delete later duplicate receipts.
+[nulls_in_required_fields] before=1  after=0  ΓÇö Reject/quarantine records with null required fields; do not promote into the clean collection.
+[type_mismatches] before=1  after=0  ΓÇö Cast numeric-looking strings to int; if not castable, quarantine the record.
+[inconsistent_categories] before=1  after=0  ΓÇö Quarantine products whose category is outside the allowed catalog enum (needs manual categorisation).
+[invalid_ranges_and_dates] before=1  after=0  ΓÇö Quarantine batches with expiry_at <= received_at or negative unit counts (corrupt receipt record).
+[broken_references] before=1  after=0  ΓÇö Quarantine orders whose customer_id does not resolve to an existing customer document.
+[mismatched_store_sku_allocations] before=1  after=0  ΓÇö Flag affected orders for manual reconciliation; do not trust their allocations for stock reporting.
+[expired_allocations] before=1  after=0  ΓÇö Flag affected orders: an order should never be allocated from a batch that had already expired at order time.
+[negative_available_stock] before=1  after=0  ΓÇö Clamp reserved_units to current_units and flag for inventory audit (reservation ledger is inconsistent).
+[unreconciled_stock_totals] before=1  after=0  ΓÇö Recompute current_units from the movement ledger (ledger is the source of truth) and correct the stored value.
+  refund adjusted: FXRET902 4000 -> 1600 paise
+[unreconciled_payment_totals] before=1  after=0  ΓÇö Cap cumulative processed refunds at the captured amount, preserving earlier refunds first and flagging adjustments.
+
+=== Data quality check summary ===
+[
+  {
+    rule: 'duplicate_ids',
+    before_count: 1,
+    treatment: 'Keep the earliest-received batch for each (purchase_order_id, po_line_index); delete later duplicate receipts.',
+    after_count: 0,
+    examples: [
+      'FXB901',
+      'FXB902'
+    ]
+  },
+  {
+    rule: 'nulls_in_required_fields',
+    before_count: 1,
+    treatment: 'Reject/quarantine records with null required fields; do not promote into the clean collection.',
+    after_count: 0,
+    examples: [
+      'customers:FXCUST902'
+    ]
+  },
+  {
+    rule: 'type_mismatches',
+    before_count: 1,
+    treatment: 'Cast numeric-looking strings to int; if not castable, quarantine the record.',
+    after_count: 0,
+    examples: [
+      'FXSKU902'
+    ]
+  },
+  {
+    rule: 'inconsistent_categories',
+    before_count: 1,
+    treatment: 'Quarantine products whose category is outside the allowed catalog enum (needs manual categorisation).',
+    after_count: 0,
+    examples: [
+      'FXSKU903'
+    ]
+  },
+  {
+    rule: 'invalid_ranges_and_dates',
+    before_count: 1,
+    treatment: 'Quarantine batches with expiry_at <= received_at or negative unit counts (corrupt receipt record).',
+    after_count: 0,
+    examples: [
+      'FXB903'
+    ]
+  },
+  {
+    rule: 'broken_references',
+    before_count: 1,
+    treatment: 'Quarantine orders whose customer_id does not resolve to an existing customer document.',
+    after_count: 0,
+    examples: [
+      'FXO902'
+    ]
+  },
+  {
+    rule: 'mismatched_store_sku_allocations',
+    before_count: 1,
+    treatment: 'Flag affected orders for manual reconciliation; do not trust their allocations for stock reporting.',
+    after_count: 0,
+    examples: [
+      'FXO903'
+    ]
+  },
+  {
+    rule: 'expired_allocations',
+    before_count: 1,
+    treatment: 'Flag affected orders: an order should never be allocated from a batch that had already expired at order time.',
+    after_count: 0,
+    examples: [
+      'FXO904'
+    ]
+  },
+  {
+    rule: 'negative_available_stock',
+    before_count: 1,
+    treatment: 'Clamp reserved_units to current_units and flag for inventory audit (reservation ledger is inconsistent).',
+    after_count: 0,
+    examples: [
+      'FXB906'
+    ]
+  },
+  {
+    rule: 'unreconciled_stock_totals',
+    before_count: 1,
+    treatment: 'Recompute current_units from the movement ledger (ledger is the source of truth) and correct the stored value.',
+    after_count: 0,
+    examples: [
+      'FXB907'
+    ]
+  },
+  {
+    rule: 'unreconciled_payment_totals',
+    before_count: 1,
+    treatment: 'Cap cumulative processed refunds at the captured amount, preserving earlier refunds first and flagging adjustments.',
+    after_count: 0,
+    examples: [
+      'FXPAY001'
+    ]
+  }
+]
+
+Total issues found: 11  |  Unhandled findings: 0
+Orders still requiring manual review: 2
+[
+  {
+    _id: 'FXO903',
+    _flagged_mismatched_allocation: true
+  },
+  {
+    _id: 'FXO904',
+    _flagged_expired_allocation: true
+  }
+]
+
+
+===== query_outputs/05_queries_output.txt =====
+================ Q1: Creation / insertion ================
+Input: a brand-new customer signing up.
+Logic: plain insertOne into customers.
+Expected output: acknowledged insert with the new _id.
+{
+  acknowledged: true,
+  insertedId: 'CUSTDEMO1'
+}
+Takeaway: creation commands are ordinary insertOne/insertMany calls; no special handling needed.
+
+================ Q2: Filter + projection + sort + count ================
+Input: all active products in the 'Dairy' category.
+Eligible records: products.category == 'Dairy' and is_active == true.
+Logic: find with a filter, project only the fields a shopper needs, sort by price ascending.
+Expected output: 5 dairy products, cheapest first.
+[
+  {
+    _id: 'SKU0001',
+    name: 'Toned Milk 500 ml',
+    pack_size: '500 ml',
+    unit_price_paise: 2800
+  },
+  {
+    _id: 'SKU0002',
+    name: 'Curd Cup 400 g',
+    pack_size: '400 g',
+    unit_price_paise: 4500
+  },
+  {
+    _id: 'SKU0004',
+    name: 'Butter 100 g',
+    pack_size: '100 g',
+    unit_price_paise: 5500
+  },
+  {
+    _id: 'SKU0003',
+    name: 'Paneer 200 g',
+    pack_size: '200 g',
+    unit_price_paise: 8900
+  },
+  {
+    _id: 'SKU0005',
+    name: 'Cheese Slices 200 g',
+    pack_size: '200 g',
+    unit_price_paise: 12000
+  }
+]
+Count check: db.products.countDocuments({category:"Dairy"}) = 5
+Takeaway: category is a flat field on products, so this is a single-collection filter with no joins.
+
+================ Q3: Expiring inventory by store ================
+Input: reference time 2026-06-30T00:00:00.000Z (the dataset's own snapshot date), window = next 10 days.
+Eligible records: inventory_batches with status='active' and expiry_at between now and now+10 days.
+Logic: filter + group by store_id to roll up batch counts and total units per store.
+Expected output: one row per store with at-risk batch/unit counts for the next 10 simulated days.
+[
+  {
+    batches_expiring: 12,
+    units_at_risk: 360,
+    store_id: 'DS003',
+    store_name: 'Sector 62 Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 360,
+    store_id: 'DS006',
+    store_name: 'Dwarka Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 360,
+    store_id: 'DS005',
+    store_name: 'NIT Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 359,
+    store_id: 'DS004',
+    store_name: 'Raj Nagar Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 356,
+    store_id: 'DS002',
+    store_name: 'Cyber City Dark Store'
+  },
+  {
+    batches_expiring: 12,
+    units_at_risk: 355,
+    store_id: 'DS001',
+    store_name: 'Connaught Place Dark Store'
+  }
+]
+Takeaway: this is the kind of query a store manager would check daily to prioritise FEFO sell-through or write-offs.
+
+================ Q4: Cancelled orders ================
+Input: every order whose lifecycle ended in cancellation.
+Eligible records: orders.status == 'cancelled'.
+Logic: filter + projection of the cancellation reason/time + sort by most recent first.
+Expected output: total cancelled = 85; showing the 10 most recent below.
+[
+  {
+    _id: 'O1042',
+    store_id: 'DS003',
+    order_total_paise: 12700,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-29T04:20:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O1044',
+    store_id: 'DS006',
+    order_total_paise: 24000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-29T03:40:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O1015',
+    store_id: 'DS006',
+    order_total_paise: 10000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-24T07:36:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  },
+  {
+    _id: 'O0997',
+    store_id: 'DS002',
+    order_total_paise: 42800,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-20T16:17:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  },
+  {
+    _id: 'O0995',
+    store_id: 'DS006',
+    order_total_paise: 39600,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-19T08:10:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0994',
+    store_id: 'DS005',
+    order_total_paise: 56000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-19T06:34:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0959',
+    store_id: 'DS002',
+    order_total_paise: 55800,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-14T02:45:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0943',
+    store_id: 'DS006',
+    order_total_paise: 26500,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-11T08:17:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  },
+  {
+    _id: 'O0912',
+    store_id: 'DS001',
+    order_total_paise: 2000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-06T07:37:00.000Z'),
+      reason: 'payment failed'
+    }
+  },
+  {
+    _id: 'O0899',
+    store_id: 'DS006',
+    order_total_paise: 39000,
+    cancellation: {
+      cancelled_at: ISODate('2026-06-02T06:41:30.000Z'),
+      reason: 'customer cancelled after payment'
+    }
+  }
+]
+Takeaway: cancellation.reason distinguishes 'payment failed' from 'customer cancelled after payment', which matters for refund handling.
+
+================ Q5: Relationship-aware query (embedded items + $lookup) ================
+Input: delivered orders, with each line item enriched with its live product name/category.
+Eligible records: orders.status == 'delivered', embedded items[] unwound one row per item.
+Logic: $unwind the embedded items array, then $lookup into products (a referenced collection) to join category info - demonstrates reading an embedded array alongside a referenced join in one pipeline.
+Expected output: one row per (order, item) pair with the item's product name/category joined in.
+[
+  {
+    order_id: 'O0001',
+    product_name: 'Toned Milk 500 ml',
+    category: 'Dairy',
+    qty: 2,
+    line_total_paise: 5600
+  },
+  {
+    order_id: 'O0003',
+    product_name: 'Instant Noodles 4pk',
+    category: 'Snacks',
+    qty: 3,
+    line_total_paise: 16800
+  },
+  {
+    order_id: 'O0004',
+    product_name: 'Cheese Slices 200 g',
+    category: 'Dairy',
+    qty: 1,
+    line_total_paise: 12000
+  },
+  {
+    order_id: 'O0004',
+    product_name: 'Curd Cup 400 g',
+    category: 'Dairy',
+    qty: 3,
+    line_total_paise: 13500
+  },
+  {
+    order_id: 'O0005',
+    product_name: 'Toned Milk 500 ml',
+    category: 'Dairy',
+    qty: 1,
+    line_total_paise: 2800
+  },
+  {
+    order_id: 'O0006',
+    product_name: 'Cola 750 ml',
+    category: 'Beverages',
+    qty: 2,
+    line_total_paise: 9000
+  },
+  {
+    order_id: 'O0006',
+    product_name: 'Curd Cup 400 g',
+    category: 'Dairy',
+    qty: 1,
+    line_total_paise: 4500
+  }
+]
+Takeaway: items/allocations are embedded because they're always read with their order; product category is referenced and joined only when a report needs it.
+
+================ Q6 (optional): Delivery SLA performance ================
+Input: all completed (status='delivered') delivery attempts.
+Eligible records: deliveries.status == 'delivered'.
+Logic: compute on-time vs late by comparing delivered_in_minutes to sla_minutes_target, group by store.
+Expected output: one row per store with delivered count and on-time %.
+[
+  {
+    delivered: 112,
+    on_time: 93,
+    store_id: 'DS004',
+    on_time_pct: 83
+  },
+  {
+    delivered: 159,
+    on_time: 128,
+    store_id: 'DS002',
+    on_time_pct: 80.5
+  },
+  {
+    delivered: 135,
+    on_time: 108,
+    store_id: 'DS006',
+    on_time_pct: 80
+  },
+  {
+    delivered: 111,
+    on_time: 87,
+    store_id: 'DS003',
+    on_time_pct: 78.4
+  },
+  {
+    delivered: 131,
+    on_time: 100,
+    store_id: 'DS005',
+    on_time_pct: 76.3
+  },
+  {
+    delivered: 151,
+    on_time: 112,
+    store_id: 'DS001',
+    on_time_pct: 74.2
+  }
+]
+Takeaway: optional once the assessed work is complete, included here as it reuses the same deliveries collection with no extra modelling.
+
+
+
+===== query_outputs/06_batch_trace_output.txt =====
+================ Batch trace: B001 ================
+
+1. Batch document:
+{
+  _id: 'B001',
+  product_id: 'SKU0001',
+  store_id: 'DS001',
+  supplier_id: 'SUP001',
+  purchase_order_id: 'PO00001',
+  po_line_index: 0,
+  received_qty: 20,
+  current_units: 18,
+  reserved_units: 0,
+  unit_cost_paise: 1680,
+  received_at: ISODate('2026-01-01T00:30:00.000Z'),
+  expiry_at: ISODate('2026-01-08T00:30:00.000Z'),
+  status: 'active'
+}
+
+2. Supplier that provided this batch:
+{
+  _id: 'SUP001',
+  name: 'NCR Dairy Distributors',
+  category_focus: [
+    'Dairy'
+  ],
+  contact_phone: '+91-11-42867825',
+  lead_time_days: 1,
+  is_active: true
+}
+
+3. Purchase order this batch was received against:
+{
+  _id: 'PO00001',
+  supplier_id: 'SUP001',
+  store_id: 'DS001',
+  status: 'received',
+  placed_at: ISODate('2025-12-31T00:30:00.000Z'),
+  expected_delivery_at: ISODate('2026-01-01T00:30:00.000Z'),
+  created_from_reorder: false,
+  lines: [
+    {
+      product_id: 'SKU0001',
+      ordered_qty: 20,
+      received_qty: 20,
+      unit_cost_paise: 1680
+    }
+  ]
+}
+
+4. Stock movements (the ledger), in chronological order:
+[
+  {
+    _id: 'MOV0000001',
+    batch_id: 'B001',
+    product_id: 'SKU0001',
+    store_id: 'DS001',
+    movement_type: 'receipt',
+    qty_delta: 20,
+    event_time: ISODate('2026-01-01T00:30:00.000Z'),
+    source_ref: {
+      type: 'purchase_order',
+      id: 'PO00001'
+    },
+    resulting_balance: 20,
+    reason: null
+  },
+  {
+    _id: 'MOV0000223',
+    batch_id: 'B001',
+    product_id: 'SKU0001',
+    store_id: 'DS001',
+    movement_type: 'dispatch',
+    qty_delta: -2,
+    event_time: ISODate('2026-01-01T03:50:30.000Z'),
+    source_ref: {
+      type: 'order',
+      id: 'O0001'
+    },
+    resulting_balance: 18,
+    reason: null
+  }
+]
+
+   Ledger sum of qty_delta = 18
+   Batch's stored current_units = 18
+   Reconciled? YES - ledger sum matches stored balance
+
+5. Order line(s) allocated from this batch:
+[
+  {
+    store_id: 'DS001',
+    placed_at: ISODate('2026-01-01T03:35:00.000Z'),
+    status: 'delivered',
+    order_id: 'O0001',
+    product_id: 'SKU0001',
+    qty_from_this_batch: 2,
+    unit_price_paise: 2800
+  }
+]
+
+================ Summary ================
+Product: SKU0001  |  Store: DS001  |  Batch: B001
+Received: +20 units
+Dispatched: -2 units
+Remaining stock (current_units): 18
+Expected per the brief: +20 receipt, -2 dispatch, 18 remaining -> MATCH
