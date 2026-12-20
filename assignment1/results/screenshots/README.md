@@ -1,6 +1,6 @@
 # Dark Batch | MongoDB output screenshots
 
-These screenshots show the saved mongosh outputs from the verified local run in a read-only log viewer. Each image identifies its source file and line range. The original text files contain the complete results.
+These images capture standard output directly from mongosh in a custom read-only Windows viewer during the 20 December 2026 local run. The viewer records the script, output line range and capture time. The database ran in an isolated MongoDB instance with seed 42. The complete run passed its quality and stock reconciliation checks.
 
 | Screenshot | Supporting evidence |
 | --- | --- |
@@ -8,3 +8,4 @@ These screenshots show the saved mongosh outputs from the verified local run in 
 | [Insertion and filtering](02_insert_and_filter.png) | [Q1 and Q2](../query_outputs/05_queries_output.txt) show the insertion acknowledgement and five active dairy products sorted by price. |
 | [Expiry by store](03_expiry_query.png) | [Q3](../query_outputs/05_queries_output.txt) groups active units by store over the ten-day expiry window. |
 | [Batch reconciliation](04_batch_trace.png) | [B001](../query_outputs/06_batch_trace_output.txt) has 18 units left after dispatching two to order O0001. |
+
